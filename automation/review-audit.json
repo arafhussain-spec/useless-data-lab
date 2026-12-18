@@ -1,0 +1,536 @@
+{
+  "scope": "Local pre-deployment review of existing original UDL catalog, not real-world scientific verification.",
+  "posts_reviewed": 66,
+  "images_checked": 90,
+  "check_count": 956,
+  "results": [
+    {
+      "id": "launch-01-manifesto",
+      "title": "Data nobody asked for",
+      "decision": "PASS",
+      "evidence": "editorial",
+      "checks": 13,
+      "images": 1
+    },
+    {
+      "id": "launch-02-scroll",
+      "title": "The Scrolling Expedition",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 15,
+      "images": 1
+    },
+    {
+      "id": "launch-03-socks",
+      "title": "The Curious Case of the Missing Socks",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 23,
+      "images": 5
+    },
+    {
+      "id": "launch-04-coffee",
+      "title": "The Suspiciously Expensive Cup",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 15,
+      "images": 1
+    },
+    {
+      "id": "launch-05-coin",
+      "title": "The Coin Conspiracy",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 15,
+      "images": 1
+    },
+    {
+      "id": "launch-06-queue",
+      "title": "The Queue Time Tax",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 15,
+      "images": 1
+    },
+    {
+      "id": "model-001",
+      "title": "The Elevator Time Tax",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-002",
+      "title": "The Toothbrush Marathon",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-003",
+      "title": "A Year of Door Handles",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-004",
+      "title": "The Microwave Countdown",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-005",
+      "title": "The Pencil Expedition",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-006",
+      "title": "The Annual Key-Tapping Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-007",
+      "title": "The Great Password Reset",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-008",
+      "title": "The Trackpad Odyssey",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-009",
+      "title": "The Unread Notification Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-010",
+      "title": "The Browser Loading Ledger",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-011",
+      "title": "The Soap Dispenser Journey",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-012",
+      "title": "An Empire of Paper Clips",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-013",
+      "title": "The Toothpaste Cap Affair",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-014",
+      "title": "The Stirring Spoon Voyage",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-015",
+      "title": "A Mountain of Receipts",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-016",
+      "title": "The Search for the Remote",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-017",
+      "title": "The Zipper Migration",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-018",
+      "title": "The Great Light Switch Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-019",
+      "title": "The Email Refresh Ritual",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-020",
+      "title": "The Keyboard Finger Trek",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-021",
+      "title": "The Airport Announcement Ledger",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-022",
+      "title": "The Cupboard Inspection Bureau",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-023",
+      "title": "The Shoelace Expedition",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-024",
+      "title": "A Lifetime of Elevator Buttons",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-025",
+      "title": "The Baggage Carousel Lottery",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-026",
+      "title": "The Eraser Pilgrimage",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-027",
+      "title": "The Sock Drawer Inventory",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-028",
+      "title": "The Alarm Snooze Accumulation",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-029",
+      "title": "The Umbrella Mechanism Tour",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-030",
+      "title": "The Grocery Bag Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-031",
+      "title": "The Printer Warming Ceremony",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-032",
+      "title": "The Window Curtain Odyssey",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-033",
+      "title": "The Digital Tab Population",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-034",
+      "title": "The Escalator Chronicle",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-035",
+      "title": "The Mouse Pointer Path",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-036",
+      "title": "The Sticky Note Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-037",
+      "title": "The Kettle Waiting Society",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-038",
+      "title": "The Office Chair Expedition",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-039",
+      "title": "The Year of Elevator Floors",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-040",
+      "title": "The File Download Waiting Club",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-041",
+      "title": "The Luggage Handle Voyage",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-042",
+      "title": "The Pencil Sharpener Bureau",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-043",
+      "title": "The Shoe-Tying Time Vault",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-044",
+      "title": "The Drawer Opening Marathon",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-045",
+      "title": "An Annual Sea of Tabs Closed",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-046",
+      "title": "The Doorbell Response Time",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-047",
+      "title": "The Measuring Tape Journey",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-048",
+      "title": "The Coffee Stirring Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-049",
+      "title": "The Restaurant Menu Dilemma",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-050",
+      "title": "The Notebook Page Expedition",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-051",
+      "title": "The Remote Control Button Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-052",
+      "title": "The Office Badge Tap Ritual",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-053",
+      "title": "The Kitchen Sponge Marathon",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-054",
+      "title": "The Annual Photocopy Census",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-055",
+      "title": "The Automatic Door Delay",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-056",
+      "title": "The Rolling Suitcase Trip",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-057",
+      "title": "The Year of Email Subjects",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-058",
+      "title": "The Phone Unlocking Ledger",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 16,
+      "images": 3
+    },
+    {
+      "id": "model-059",
+      "title": "The Tap Handle Journey",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    },
+    {
+      "id": "model-060",
+      "title": "The Infinite Checklist",
+      "decision": "PASS",
+      "evidence": "illustrative_model",
+      "checks": 14,
+      "images": 1
+    }
+  ]
+}

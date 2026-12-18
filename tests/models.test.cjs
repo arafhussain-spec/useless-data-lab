@@ -1,0 +1,15 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
+const html=fs.readFileSync(require('node:path').resolve(__dirname,'../index.html'),'utf8');
+const models=vm.runInNewContext(html.match(/<script id="models">([\s\S]*?)<\/script>/)[1]+'\n;studies;');
+const find=id=>models.find(x=>x.id===id);
+const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-8, a+' != '+b);
+test('sock pairs: no loss',()=>close(find('socks').calc({pairs:10,risk:0,washes:20}).rows.at(-1).value,10));
+test('sock pair survival squared',()=>close(find('socks').calc({pairs:10,risk:10,washes:1}).rows.at(-1).value,8.1));
+test('coffee time conversion',()=>close(find('coffee').calc({cups:2,mins:5,days:60}).rows[0].value,10));
+test('scroll cm to km',()=>close(find('scroll').calc({swipes:100,length:10,days:100}).rows[0].value,1));
+test('queue time conversion',()=>close(find('waiting').calc({queues:2,mins:15,days:100}).rows[0].value,50));
+test('coin exact complement',()=>close(find('coins').calc({streak:1,trials:2}).rows.at(-1).value,75));
+test('all models finite, non-negative across endpoints',()=>{for(const m of models)for(const v of ['min','max','val']){const args=Object.fromEntries(m.controls.map(c=>[c.name,c[v]]));const result=m.calc(args);assert.ok(result.rows.every(row=>Number.isFinite(row.value)&&row.value>=0));assert.equal(result.metrics.length,3)}});

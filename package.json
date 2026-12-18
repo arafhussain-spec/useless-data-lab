@@ -1,0 +1,10 @@
+{
+  "name": "useless-data-lab",
+  "version": "0.5.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/models.test.cjs automation/tests/*.test.cjs",
+    "preview": "node automation/pipeline.cjs prepare"
+  },
+  "dependencies": {"@napi-rs/canvas": "0.1.100"}
+}

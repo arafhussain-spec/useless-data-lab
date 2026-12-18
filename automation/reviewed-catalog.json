@@ -1,0 +1,550 @@
+{
+  "schema": 1,
+  "policy": "Original UDL editorial and hypothetical model scenarios only. New or changed catalog entries require review before registry updates.",
+  "entries": {
+    "launch-01-manifesto": {
+      "id": "launch-01-manifesto",
+      "title": "Data nobody asked for",
+      "record_hash": "5b9c8ba88a2f4b1f1efa1f7f8e0b40765db191b414b944a4ab39626847449c34",
+      "kind": "editorial",
+      "rationale": "Brand introduction and scientific-satire manifesto; no measured-data claim.",
+      "asset_hashes": {
+        "automation/launch/manifesto.png": "af415477a426e9ea12c6f3bfc594823d6d2cb6da60926ff222196313299adbca"
+      }
+    },
+    "launch-02-scroll": {
+      "id": "launch-02-scroll",
+      "title": "The Scrolling Expedition",
+      "record_hash": "4c0b0f2e8c37300b8d60a13df57d2094e6346735deb1ba5774bfab665a306e3b",
+      "kind": "illustrative_model",
+      "rationale": "Everyday digital motion as a distance calculation.",
+      "asset_hashes": {
+        "creative/editorial/01_scrolling_expedition.png": "21ea034036ec648c3be6c32cfac81af835e2695bfd245f324268683180d89c45"
+      }
+    },
+    "launch-03-socks": {
+      "id": "launch-03-socks",
+      "title": "The Curious Case of the Missing Socks",
+      "record_hash": "8794d8b00430fce7c15cb5ce369213a5622a5ff3135cb2514dddb17776cc858d",
+      "kind": "illustrative_model",
+      "rationale": "Laundry mystery illustrates an independent probability model.",
+      "asset_hashes": {
+        "creative/carousels/the-sock-conspiracy/01_cover.png": "250f3bc02d215c91bcc5ce9346bb480e4b3f8b70ef0e91fe1ee89f43d514984a",
+        "creative/carousels/the-sock-conspiracy/02_evidence.png": "18f3a0e5f44d6f6c85b4dc22d6184d4beb7b5bf2e190b709764e3955f36f4fbf",
+        "creative/carousels/the-sock-conspiracy/03_vanishing_act.png": "f896156854de795dab3f25061402dac6a7cc059e7f3730e37c697d93267d7438",
+        "creative/carousels/the-sock-conspiracy/04_result.png": "593896f13d75a0333b1890708ad487a4257f91fe94784fc68da106e8859a4182",
+        "creative/carousels/the-sock-conspiracy/05_conclusion.png": "b19717ebc362e66688e37acc835e2899ddaac5c997267b1f7ff8b5e387971ad4"
+      }
+    },
+    "launch-04-coffee": {
+      "id": "launch-04-coffee",
+      "title": "The Suspiciously Expensive Cup",
+      "record_hash": "6a72f14a6d9925fd8e54bf5ffa507d9e1fe1bef672e115fba93d75beb17c1427",
+      "kind": "illustrative_model",
+      "rationale": "Everyday coffee breaks converted into an annual time budget.",
+      "asset_hashes": {
+        "creative/posters/01_the_suspiciously_expensive_cup.png": "df64345b36782ba655ecf173a18cff32936e0c9395e54fabceda6c6748b1c237"
+      }
+    },
+    "launch-05-coin": {
+      "id": "launch-05-coin",
+      "title": "The Coin Conspiracy",
+      "record_hash": "00c1b1b0f7675855fff8891c817e57f5596e9521693f1fe0f2789a4a1d25f6a6",
+      "kind": "illustrative_model",
+      "rationale": "A fair-coin probability example explains coincidences.",
+      "asset_hashes": {
+        "examples/UDL_coins_instagram.png": "c5e30c2c19448f799a60333738883e2760dfbedae57ba3872cb7cc1c1d26dfc5"
+      }
+    },
+    "launch-06-queue": {
+      "id": "launch-06-queue",
+      "title": "The Queue Time Tax",
+      "record_hash": "73ed56252ef38c61b5776616c0e42508c598265ef223b9c18ca394ec0b8e2ec5",
+      "kind": "illustrative_model",
+      "rationale": "Waiting time aggregated across an explicitly hypothetical year.",
+      "asset_hashes": {
+        "examples/UDL_waiting_instagram.png": "42c12b19088c0316b66983ce3be747993e641f5a29aa7d18563e0a6c61a91eb7"
+      }
+    },
+    "model-001": {
+      "id": "model-001",
+      "title": "The Elevator Time Tax",
+      "record_hash": "9bd8701405bb56daaecf3cc9f7a6e1a8014b7b563b20c858dc24573a7549094a",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-002": {
+      "id": "model-002",
+      "title": "The Toothbrush Marathon",
+      "record_hash": "81a510f471fee74f69527743a7ba84ed34c6885f66265390a5de2948bb01a720",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-003": {
+      "id": "model-003",
+      "title": "A Year of Door Handles",
+      "record_hash": "68045123edaacbe8658a93bf06e0bb863e64510e43385dee6edb67ada528a64c",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-004": {
+      "id": "model-004",
+      "title": "The Microwave Countdown",
+      "record_hash": "81b9a00c097188c4398c1770e0849a751a753925b8cb0293848fb4ad85027ab0",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-005": {
+      "id": "model-005",
+      "title": "The Pencil Expedition",
+      "record_hash": "b1c3b6188db85c532bccb497bf333ff0c560857572a5c07f1d62a44b61eed163",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-006": {
+      "id": "model-006",
+      "title": "The Annual Key-Tapping Census",
+      "record_hash": "5fc82fc9cb6f6fe5b8af411fa034d367fd078f53ad5e8d4bbdade33dca970924",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-007": {
+      "id": "model-007",
+      "title": "The Great Password Reset",
+      "record_hash": "b610c18de8dfd09675a9d23bac27800e76298805ca9230d2041b7433cdeca58e",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-008": {
+      "id": "model-008",
+      "title": "The Trackpad Odyssey",
+      "record_hash": "99c0472375b2922a6147b65418d1f1f6fa1cf5e4a603c9bc527f0e95d0942749",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-009": {
+      "id": "model-009",
+      "title": "The Unread Notification Census",
+      "record_hash": "490828056735bb7affb4db07b8bd7862bdd15ccc9eadbc7d0af4bc32e01d006c",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-010": {
+      "id": "model-010",
+      "title": "The Browser Loading Ledger",
+      "record_hash": "13933540fd1728bf2ad8f733ffeab09a86296e7558c9f6ae519837a77756296c",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-011": {
+      "id": "model-011",
+      "title": "The Soap Dispenser Journey",
+      "record_hash": "5d7a56d26d94279401bd24ad1d2f1246dfb1426c638a7158d118c634d9022b14",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-012": {
+      "id": "model-012",
+      "title": "An Empire of Paper Clips",
+      "record_hash": "6cb2861da2f131bfca8d6f5390a5a88a809b35aec8fbe38348a4278983b67290",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-013": {
+      "id": "model-013",
+      "title": "The Toothpaste Cap Affair",
+      "record_hash": "d80145a37644d7910839916938e24d58a6476da2d9044faddb7dda0311fcc108",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-014": {
+      "id": "model-014",
+      "title": "The Stirring Spoon Voyage",
+      "record_hash": "e93a0fa1c1e32950d76affe8883c0dad827ba25a5cd233cfbab759181ae9b4ae",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-015": {
+      "id": "model-015",
+      "title": "A Mountain of Receipts",
+      "record_hash": "c00114cbd5d0fabe11286eea4c807f5ec98df34c232bd66c01ed95e5effc17b1",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-016": {
+      "id": "model-016",
+      "title": "The Search for the Remote",
+      "record_hash": "638d34aaff9504cc1c2dcd4c96ab3cd8ab88f9ef5db3acd09751e8ea81554f76",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-017": {
+      "id": "model-017",
+      "title": "The Zipper Migration",
+      "record_hash": "e34df5dc565aaa73274a2acf81146c1b4305d27d4ae0f210ef33996426a48513",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-018": {
+      "id": "model-018",
+      "title": "The Great Light Switch Census",
+      "record_hash": "e37b2774f08295ff688f2a902669062382785aa527d1a6739c6e1bfea575967b",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-019": {
+      "id": "model-019",
+      "title": "The Email Refresh Ritual",
+      "record_hash": "3339e306d0ba87e8a6ce4a23d3fa7953d1e6a8e593410bed88cceff94b8372ba",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-020": {
+      "id": "model-020",
+      "title": "The Keyboard Finger Trek",
+      "record_hash": "a764aaa482d9defb477b785611cebb96474d5ffbd2c9c0f5b7d1fd7fe27373b1",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-021": {
+      "id": "model-021",
+      "title": "The Airport Announcement Ledger",
+      "record_hash": "5c377df0d098fe6f46632e235548ccaded52dabf61b3a658e2a79dddc494bfec",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-022": {
+      "id": "model-022",
+      "title": "The Cupboard Inspection Bureau",
+      "record_hash": "0079c167ea6667d181203c82be23acba46b4a636e40022e4051dd2b26f6d4864",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-023": {
+      "id": "model-023",
+      "title": "The Shoelace Expedition",
+      "record_hash": "dc16a8500bda35ef224ce237b9147a635c5b2f42c05ad7dfd471650843845b47",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-024": {
+      "id": "model-024",
+      "title": "A Lifetime of Elevator Buttons",
+      "record_hash": "235336c7b9d6b7bd5618fd2cf32d5b6b0b48c517a53b5cedbcde32384bd1b6d1",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-025": {
+      "id": "model-025",
+      "title": "The Baggage Carousel Lottery",
+      "record_hash": "aadf7e0031ce05f058fd532fab67468566511eb81503ab048de82600c6e503d7",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-026": {
+      "id": "model-026",
+      "title": "The Eraser Pilgrimage",
+      "record_hash": "f15203d4ba8508ed9d5023e83e5a42177c2777ea07cd92cb9179f84a98c7deee",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-027": {
+      "id": "model-027",
+      "title": "The Sock Drawer Inventory",
+      "record_hash": "411970b8bbf36e32e70cea2ceef1d5cfec23093250bc112e87f0ca64c784fed5",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-028": {
+      "id": "model-028",
+      "title": "The Alarm Snooze Accumulation",
+      "record_hash": "a940ea86e6528321376a74d0ce6b4d5a67acf8e81f888ae75009d9b8920339e6",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-029": {
+      "id": "model-029",
+      "title": "The Umbrella Mechanism Tour",
+      "record_hash": "b1583d7206cdeceaca311a3d844d3bdf99268488e0ac68c23eab90ca2cb4aefe",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-030": {
+      "id": "model-030",
+      "title": "The Grocery Bag Census",
+      "record_hash": "c59efedf7856215854964939dbc1cb033b669273184ac745583c47da336337fa",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-031": {
+      "id": "model-031",
+      "title": "The Printer Warming Ceremony",
+      "record_hash": "1592c63cc702726624b210f8c07572b5e1773cc2039aab51cce872d31de86a98",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-032": {
+      "id": "model-032",
+      "title": "The Window Curtain Odyssey",
+      "record_hash": "993742bd78b53008fa27dc72a91debeff73774758600088eb12d13ea28c45b6c",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-033": {
+      "id": "model-033",
+      "title": "The Digital Tab Population",
+      "record_hash": "3ff505beb34f9e4941a7dd4b7292cdb3466e68b3e51ca4cf5d1bd664f1fae6f9",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-034": {
+      "id": "model-034",
+      "title": "The Escalator Chronicle",
+      "record_hash": "a872ffb31b03847b3151cb331b79d85c425b93e904091cf24e6373ea93f5b3e6",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-035": {
+      "id": "model-035",
+      "title": "The Mouse Pointer Path",
+      "record_hash": "bd80f58a9d1764302aa06b2eb038d6475eed00ba96dfb72d8b04daf309ba39a1",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-036": {
+      "id": "model-036",
+      "title": "The Sticky Note Census",
+      "record_hash": "7862f7f5e40e991f59492fbb6755aaac99617203da741a836bf580ba32baad5e",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-037": {
+      "id": "model-037",
+      "title": "The Kettle Waiting Society",
+      "record_hash": "6a286abba65ab6b62bb905a7af997677d26f3aa5765d5a836129c1bd40512980",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-038": {
+      "id": "model-038",
+      "title": "The Office Chair Expedition",
+      "record_hash": "d99a8fa84dce98cb66df60f1acd7c6be26c083a281b1e63d9fa005a4f732d789",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-039": {
+      "id": "model-039",
+      "title": "The Year of Elevator Floors",
+      "record_hash": "83a031f4bc96a86b4b69249a1c7cdaac57d0e7bf92b935efcdb252c52b1be7d3",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-040": {
+      "id": "model-040",
+      "title": "The File Download Waiting Club",
+      "record_hash": "f8d9c3fa02d23810b4153347be5d999130c633016707074c960670ec3185f5a8",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-041": {
+      "id": "model-041",
+      "title": "The Luggage Handle Voyage",
+      "record_hash": "3345bd9dc3e606142b212d60492b33feaccb647b72cd7079acc3635f2c9ff7dc",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-042": {
+      "id": "model-042",
+      "title": "The Pencil Sharpener Bureau",
+      "record_hash": "8b13ede586c8f0fbb0262a36b8b858fa8a6ca9ce96f4851d72c7522f09639819",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-043": {
+      "id": "model-043",
+      "title": "The Shoe-Tying Time Vault",
+      "record_hash": "be15588a6b3dbfd5388622f7507e4296049f54480ae82a6f0827f4ea9ff43242",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-044": {
+      "id": "model-044",
+      "title": "The Drawer Opening Marathon",
+      "record_hash": "dd3df07fdb2bc96ae29bf0b8c25e0390fbe5b3fe7a513d7fc706791973181767",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-045": {
+      "id": "model-045",
+      "title": "An Annual Sea of Tabs Closed",
+      "record_hash": "859d8d7d588f990edb8ac5391f920d37fc7c9a5a3b7069ea7cd33cb43d06b57f",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-046": {
+      "id": "model-046",
+      "title": "The Doorbell Response Time",
+      "record_hash": "70179e4f4445c6c3137473a7f3bcfcef1301cc150a64ec04be3cf735ee992b2b",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-047": {
+      "id": "model-047",
+      "title": "The Measuring Tape Journey",
+      "record_hash": "7e2d264538b4f4dabdb11017333e31bd7d0d76fc6f04bd358fccf6d0d05bbc73",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-048": {
+      "id": "model-048",
+      "title": "The Coffee Stirring Census",
+      "record_hash": "537d949ca8d211f2ab7759bcbebbc2ea6aff9fd9c2ca1cb203aa4f5a2824b43e",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-049": {
+      "id": "model-049",
+      "title": "The Restaurant Menu Dilemma",
+      "record_hash": "34507c3acb84c7df56b7f7014fc6dccb06ab138aa84c88d4c88fa1dab4f27b67",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-050": {
+      "id": "model-050",
+      "title": "The Notebook Page Expedition",
+      "record_hash": "32ab72688b1f69624632e67f27558831c8e8b93dedab46d10eec2b872dbed22c",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-051": {
+      "id": "model-051",
+      "title": "The Remote Control Button Census",
+      "record_hash": "4a36a48534805cba036aa3b6c14c8d49822336a7eaafa765eebff30126205fae",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-052": {
+      "id": "model-052",
+      "title": "The Office Badge Tap Ritual",
+      "record_hash": "3d69f019f2eda88d6fe73dddf6ec28d02ec06424720674559c6fd4a585a070dd",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-053": {
+      "id": "model-053",
+      "title": "The Kitchen Sponge Marathon",
+      "record_hash": "dec5c5eb14dffb9200ae7c2ef6e5eb2e22f30df14ea151f09b93f57ee930dfbe",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-054": {
+      "id": "model-054",
+      "title": "The Annual Photocopy Census",
+      "record_hash": "6de12ce9adad14777b2a7bdd34a99a85b1e2d62a2f020cace9dbe8a1535b200b",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-055": {
+      "id": "model-055",
+      "title": "The Automatic Door Delay",
+      "record_hash": "335eb77aaa2d855f29a54d926bb6186b1f8ac2408a6500e1fc8710fd4007f379",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-056": {
+      "id": "model-056",
+      "title": "The Rolling Suitcase Trip",
+      "record_hash": "2f16ed603bae006fb774c11f1f5f4ae63033eb7ec6477fa5c3c417f8aafb1179",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-057": {
+      "id": "model-057",
+      "title": "The Year of Email Subjects",
+      "record_hash": "fe6a64ed25c3f00d2ad97433b183e4d5baec5748ea879b6bd79ffeddc05ae111",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "model-058": {
+      "id": "model-058",
+      "title": "The Phone Unlocking Ledger",
+      "record_hash": "29373e2013d8127351abcdd3f00bae4a1ca30c8976e47d89887659d48ec1dec6",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent time budget.",
+      "asset_hashes": {}
+    },
+    "model-059": {
+      "id": "model-059",
+      "title": "The Tap Handle Journey",
+      "record_hash": "990282bb9a97d522b21431667a790c8e640ff438441ed7c760015506c7c7b447",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent distance estimate.",
+      "asset_hashes": {}
+    },
+    "model-060": {
+      "id": "model-060",
+      "title": "The Infinite Checklist",
+      "record_hash": "7476da510fa1565257cd9bac38c5750897a17ee65d48bc58ac2e38d8fab619f3",
+      "kind": "illustrative_model",
+      "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    }
+  }
+}
