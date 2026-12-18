@@ -1,0 +1,8 @@
+node_modules/
+automation-preview/
+automation-preview-selection.json
+*.tmp
+.env
+.env.*
+
+automation/review-failure.json
