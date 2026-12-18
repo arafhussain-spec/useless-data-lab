@@ -3,15 +3,17 @@ const {load,reconcile,canPublishToday}=require('./pipeline.cjs');
 const {verifyArchive,sha256}=require('./review.cjs');
 const root=path.resolve(__dirname,'..');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-function client({token,userId,version,fetcher=fetch,delay=sleep}){
+function client({token,userId,version,mode,fetcher=fetch,delay=sleep}){
  if(!token||!/^\d+$/.test(userId||'')||!/^v\d+\.\d+$/.test(version||''))throw Error('Meta token, numeric IG user ID and API version must be configured.');
- const base='https://graph.instagram.com/'+version;
+ const host=mode==='unified'?'graph.facebook.com':mode==='instagram_login'?'graph.instagram.com':null;
+ if(!host)throw Error('Set IG_API_MODE to unified or instagram_login; refusing to guess the token route.');
+ const base='https://'+host+'/'+version;
  async function request(endpoint,params={},method='POST'){
   const url=new URL(base+'/'+endpoint);
-  const options={method,headers:{Authorization:'Bearer '+token},signal:AbortSignal.timeout(45000)};
+  const options={method,headers:{Authorization:'Bearer '+token},signal:AbortSignal.timeout(45000),redirect:'error'};
   if(method==='GET'){for(const [k,v] of Object.entries(params))url.searchParams.set(k,v)}else{options.body=new URLSearchParams(params)}
-  const response=await fetcher(url,options);let data;try{data=await response.json()}catch{throw Error('Meta returned an unreadable response ('+response.status+')')}
-  if(!response.ok||data.error)throw Error('Meta request failed: HTTP '+response.status+'; code '+(data.error?.code??'unknown')+'; subcode '+(data.error?.error_subcode??'none')+'. Review in Meta dashboard; no automatic publish retry.');
+  let response;try{response=await fetcher(url,options)}catch{throw Error('Meta network request failed; stop and inspect. No automatic publish retry.')}let data;try{data=await response.json()}catch{throw Error('Meta returned an unreadable response ('+response.status+')')}
+  if(!response.ok||data.error)throw Error('Meta request failed: HTTP '+response.status+'; code '+(Number.isInteger(data.error?.code)?data.error.code:'unknown')+'; subcode '+(Number.isInteger(data.error?.error_subcode)?data.error.error_subcode:'none')+'. Review in Meta dashboard; no automatic publish retry.');
   return data;
  }
  async function ready(id){
@@ -32,8 +34,30 @@ function client({token,userId,version,fetcher=fetch,delay=sleep}){
  }
  async function verifyAccount(expected){
   if(!/^[A-Za-z0-9_.]{1,30}$/.test(expected||''))throw Error('Set IG_EXPECTED_USERNAME to the exact UDL account handle without @');
-  const account=await request('me',{fields:'id,username'},'GET');
-  if(String(account.id)!==String(userId)||String(account.username||'').toLowerCase()!==expected.toLowerCase())throw Error('Instagram account identity does not match configured UDL account. Refusing publication.');
+  const matches=account=>String(account?.id)===String(userId)&&String(account?.username||'').toLowerCase()===expected.toLowerCase();
+  if(mode==='unified'){
+   // /me is the integration's system user, not an Instagram profile.
+   // Read all assigned assets on the fixed Meta host; never follow an arbitrary paging URL.
+   let after,found=false;const cursors=new Set();
+   for(let page=0;page<10;page++){
+    const params={fields:'id,username',limit:'100'};if(after)params.after=after;
+    const assigned=await request('me/assigned_instagram_accounts',params,'GET');
+    if(!Array.isArray(assigned.data))throw Error('Cannot verify assigned Instagram accounts.');
+    for(const account of assigned.data){
+     if(!matches(account))throw Error('Unexpected Instagram account assigned to this token. Restrict authorization to the UDL account.');
+     found=true;
+    }
+    if(!assigned.paging?.next){
+     if(!found)throw Error('Configured UDL account is not assigned to this token.');
+     break;
+    }
+    after=assigned.paging?.cursors?.after;
+    if(typeof after!=='string'||!after||cursors.has(after)||page===9)throw Error('Cannot safely complete assigned-account verification.');
+    cursors.add(after);
+   }
+  }
+  const account=await request(mode==='unified'?userId:'me',{fields:'id,username'},'GET');
+  if(!matches(account))throw Error('Instagram account identity does not match configured UDL account. Refusing publication.');
   return {id:String(account.id),username:account.username}
  }
  return {publish,verifyAccount}
@@ -43,7 +67,7 @@ async function waitForPublicJpeg(url,expectedHash){
  throw Error('Published media unavailable over public HTTPS; stop before Meta publishing.')
 }
 async function main(){
- const api=client({token:process.env.IG_ACCESS_TOKEN,userId:process.env.IG_USER_ID,version:process.env.IG_API_VERSION});
+ const api=client({token:process.env.IG_ACCESS_TOKEN,userId:process.env.IG_USER_ID,version:process.env.IG_API_VERSION,mode:process.env.IG_API_MODE});
  const account=await api.verifyAccount(process.env.IG_EXPECTED_USERNAME);
  if(process.argv.includes('--verify')){console.log('Verified target account: @'+account.username);return}
  if(process.env.UDL_AUTOPUBLISH!=='true')throw Error('Publishing disabled. Set UDL_AUTOPUBLISH only after setup.');

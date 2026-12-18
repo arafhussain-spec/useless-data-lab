@@ -27,6 +27,7 @@ jobs:
     timeout-minutes: 12
     env:
       UDL_AUTOPUBLISH: ${{ vars.UDL_AUTOPUBLISH }}
+      IG_API_MODE: ${{ vars.IG_API_MODE }}
       IG_API_VERSION: ${{ vars.IG_API_VERSION }}
       IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
       VERIFY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}

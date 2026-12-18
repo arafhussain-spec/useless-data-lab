@@ -38,14 +38,16 @@ Open [the creative gallery](creative/index.html) from the repository version to 
 
 ## Automated publishing
 
-The [Instagram automation setup guide](automation/SETUP.md) describes the disabled-by-default GitHub Actions pipeline, professional-account setup, 66-post queue, one post per Istanbul calendar day, automated editorial checkpoint, single-image and carousel publishing, and fail-closed posting ledger. No Instagram account or repository is connected yet.
+The [Instagram automation setup guide](automation/SETUP.md) describes the disabled-by-default GitHub Actions pipeline, professional-account setup, 66-post queue, one post per Istanbul calendar day, automated editorial checkpoint, single-image and carousel publishing, and fail-closed posting ledger. The GitHub repository and brand Instagram account exist. The Meta app uses Unified Login; production authorization has not yet been verified and the automatic posting flag remains disabled.
 
 ## Tests
 
 Requires Node.js. From the repository root:
 
 ```sh
-node --test tests/models.test.cjs
+npm install
+npm test
+npm run preview
 ```
 
 ## Publish with GitHub Pages
@@ -63,4 +65,4 @@ node --test tests/models.test.cjs
 - Add a seeded simulation mode and comparisons across assumptions.
 - Choose a license before public distribution.
 
-Project status: prototype v0.5.0. License intentionally not selected yet.
+Project status: prototype v0.5.1. License intentionally not selected yet.

@@ -1,6 +1,6 @@
 # Useless Data Labs: Instagram automation
 
-This repository contains a disabled-by-default publishing pipeline. It is not deployed, and no Instagram account has been created, connected or posted to. The owner must complete account authorization and enable the workflow.
+This repository is deployed at https://arafhussain-spec.github.io/useless-data-lab/. The brand account @uselessdatalabs is created and professional. The Meta app is set up with Unified Login; authorization and the real-token test are still pending. Publishing is disabled until verification and explicit activation. No publication has been made.
 
 ## Schedule and content
 
@@ -13,7 +13,7 @@ This repository contains a disabled-by-default publishing pipeline. It is not de
 
 ## Step 1: Create the brand account
 
-Create a new Instagram account directly in the Instagram app or https://www.instagram.com/accounts/emailsignup/. Try @uselessdatalabs (availability not checked). Use your own email and secure password. Complete any verification yourself. Convert it to a professional Business account through Settings and activity > Account type and tools or the professional account setup flow. Creator is also supported by Instagram Login, but Business is the recommended brand choice. Professional accounts are public.
+The brand account @uselessdatalabs already exists. For a replacement account, create it directly in the Instagram app or https://www.instagram.com/accounts/emailsignup/. Use your own email and secure password. Complete any verification yourself. Convert it to a professional Business account through Settings and activity > Account type and tools or the professional account setup flow. Creator is also supported by Instagram Login, but Business is the recommended brand choice. Professional accounts are public.
 
 Profile name: Useless Data Labs | Data & Satire
 
@@ -36,12 +36,17 @@ GitHub Pages is optional for publishing; the workflow uses an immutable raw GitH
 
 ## Step 3: Authorize the Meta app
 
-Visit https://developers.facebook.com/apps/ and follow Meta's Instagram API with Instagram Login setup for a professional account that you control. Create an app, add Instagram, and grant the basic account and content-publishing permissions in the current Meta app dashboard. This solution uses graph.instagram.com, not the Facebook Login path. Connect the new UDL account using Meta's official authorization flow, not a username/password script. Account roles, testing/live mode, access level or app review may need configuration depending on Meta's current requirements. Do not bypass verification or review.
+Open the existing app from https://developers.facebook.com/apps/. Its dashboard offers **Instagram API with Unified Login**, not the older Instagram Login route. Use a Facebook Login for Business configuration bound to the dedicated brand business portfolio and authorize only @uselessdatalabs. Accept any outstanding Instagram tester invitation in Meta/Instagram first. Do not use the broad template if it requests unrelated ads, messages, comments, or personal-account access. Request only the permissions needed for basic account access and content publishing (Instagram permissions `instagram_basic` and `instagram_content_publish`); confirm the actual required configuration and asset tasks in Meta. Account roles, business verification and app review may be required.
 
-Obtain a valid Instagram User access token and the numeric ID for the authorized account. For the identity check, use the account ID returned by the Instagram API /me?fields=id,username response. If the dashboard presents a different login/product, stop and configure Instagram Login before using this code. Use the supported API version shown in your app dashboard (format vXX.0). The code does not guess a version. Token expiration and permissions must be monitored and maintained; this package does not automate credential renewal.
+Use Meta's official authorization flow to obtain the appropriate business integration system-user access token. No personal account password, app secret, or raw access token belongs in this repository or chat. Follow the dashboard for token validity and renewal. Do not assume a token never expires; revocation or loss of access must stop publication.
 
-Meta overview/changelog: https://developers.facebook.com/docs/instagram/platform/instagram-api/changelog/
-Content publishing reference: https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/content-publishing/
+**Compatibility in v0.5.1:** Set `IG_API_MODE=unified` for this app. It uses `https://graph.facebook.com/{version}/me/assigned_instagram_accounts?fields=id,username` to verify the assigned account, then `/{IG_USER_ID}?fields=id,username` to cross-check the exact profile. The assigned account list must contain only the authorized UDL profile; extra accounts cause a refusal. The system-user ID from `/me` is not the Instagram user ID. In either API mode the publisher uses `/{IG_USER_ID}/media` and `/{IG_USER_ID}/media_publish`, with container status polling and ordered carousel children. Use the numeric ID returned for the actual Instagram account and the API version shown by the dashboard. The code does not guess the version or send a token to an alternate host.
+
+For an existing legacy Instagram Login app only, `IG_API_MODE=instagram_login` retains the prior `graph.instagram.com` and `/me?fields=id,username` route, with its own compatible Instagram user access token and permissions. Do not use legacy credentials with Unified Login.
+
+Official Meta documentation: https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login/
+Official assigned Instagram account reference: https://developers.facebook.com/docs/graph-api/reference/user/assigned_instagram_accounts/
+Official publishing reference: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media_publish/
 
 ## Step 4: Set repository secrets/variables
 
@@ -52,6 +57,7 @@ Repository **secrets**:
 - IG_USER_ID — account numeric ID.
 
 Repository **variables**:
+- IG_API_MODE — `unified` for our new Meta app; no implicit fallback.
 - IG_API_VERSION — configured version, e.g. vXX.0 (replace with the actual supported value).
 - IG_EXPECTED_USERNAME — selected UDL username, without @.
 - UDL_AUTOPUBLISH — leave unset or false until verification and consent.
@@ -62,7 +68,7 @@ Never paste credentials in chat, a README, a commit or an issue. The token is se
 
 In GitHub Actions > UDL Instagram publisher > Run workflow, choose **preview**. Download udl-post-preview from the Actions artifact; this renders the first pending post without making a claim or posting.
 
-Then choose **verify**. This validates the token's account identity without creating a media container or posting. It does not prove the content-publishing permission.
+Then choose **verify** while UDL_AUTOPUBLISH is false/unset. This validates the token and exact assigned account identity using GET requests only, without creating a media container or posting. Inspect the Meta dashboard to confirm content-publishing permission separately; read-only verification does not prove a successful write or asset eligibility for publishing. If verification fails, stop and resolve the configuration. Do not activate the pipeline until this check has passed.
 
 When the preview and account verification are correct, set UDL_AUTOPUBLISH=true only if you authorize live, fully automatic posting. You can manually run **publish** once and confirm the actual post on the new Instagram page. Scheduled runs will subsequently attempt one post per day. Do not enable the flag unless the repository is fully configured and you are ready for publication. A scheduled job may run shortly after you enable it.
 
@@ -102,6 +108,6 @@ Use Actions to inspect failures, authorization expiry, and content queue exhaust
     npm test
     npm run preview
 
-Visual outputs are stored in automation-preview/ locally, which is gitignored. Unit tests mock remote Meta responses; they do not exercise real authentication or live posting. The first real end-to-end publish must be completed after account setup.
+Visual outputs are stored in automation-preview/ locally, which is gitignored. Unit tests mock both Meta login routes, verify-only requests, account assignment and pagination, wrong-account rejection, credential-safe errors, single-image and carousel publishing. They do not exercise real authentication or live posting. The first real end-to-end publish must be completed after account setup.
 
 Official GitHub reference: https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets
