@@ -1,12 +1,14 @@
 {
   "posts": {
     "launch-01-manifesto": {
-      "status": "in_flight",
+      "status": "published",
       "title": "Data nobody asked for",
       "fingerprint": "c88251ed2511867b944a08529e3ee626d3847e2b81249e2d8c2652c6f19e8562",
       "review_sha256": "48ab3a71190b63edcf29611efb8db84dcf85b363297d9a19348275e43daa4962",
       "claimed_at": "2026-12-19T02:45:45.967Z",
-      "run_id": "50433525398"
+      "run_id": "50433525398",
+      "media_id": "18115428668212125",
+      "published_at": "2026-12-19T02:46:03.297Z"
     }
   }
 }
