@@ -11,12 +11,14 @@
       "published_at": "2026-12-19T02:46:03.297Z"
     },
     "launch-02-scroll": {
-      "status": "in_flight",
+      "status": "published",
       "title": "The Scrolling Expedition",
       "fingerprint": "eec722fbd6f8682da07c1540cebd6735ff8253a58aae3a702d0f6f1bb2b7f87c",
       "review_sha256": "a2355f68b3ddc3522e4c7b86e2135891b8a9f318ee6638d94f64a22549b64757",
       "claimed_at": "2026-12-19T02:50:35.431Z",
-      "run_id": "50433973921"
+      "run_id": "50433973921",
+      "media_id": "18140165551679032",
+      "published_at": "2026-12-19T02:50:49.495Z"
     }
   }
 }
