@@ -53,21 +53,3 @@ test('Network failures and malicious API error values do not disclose credential
   await assert.rejects(()=>api.verifyAccount('uselessdatalabs'),e=>!e.message.includes('secret-access-token'));
  }
 });
-
-test('one-time second post exception is date, mode, queue item and run bound',()=>{
- const {canPublishForMode}=require('../pipeline.cjs');
- const day=new Date('2026-12-19T03:00:00Z'), tomorrow=new Date('2026-12-20T03:00:00Z');
- const first={'launch-01-manifesto':{status:'published',published_at:'2026-12-19T02:46:03Z'}};
- const s={posts:first}, env={UDL_SECOND_TEST:'true',GITHUB_EVENT_NAME:'workflow_dispatch',GITHUB_RUN_ID:'123'};
- assert.equal(canPublishForMode(s,'launch-02-scroll',day,env),true);
- assert.equal(canPublishForMode(s,'launch-02-scroll',day,{...env,UDL_SECOND_TEST:'false'}),false);
- assert.equal(canPublishForMode(s,'launch-02-scroll',day,{...env,GITHUB_EVENT_NAME:'schedule'}),false);
- assert.equal(canPublishForMode(s,'launch-02-scroll',tomorrow,env),false);
- assert.equal(canPublishForMode(s,'launch-03-socks',day,env),false);
- assert.equal(canPublishForMode({posts:{}},'launch-02-scroll',day,env),false);
- assert.equal(canPublishForMode({posts:{...first,'launch-03-socks':{status:'published',published_at:day.toISOString()}}},'launch-02-scroll',day,env),false);
- for(const [status,run_id,allowed] of [['published','123',false],['in_flight','123',true],['in_flight','999',false]]){
-  assert.equal(canPublishForMode({posts:{...first,'launch-02-scroll':{status,run_id}}},'launch-02-scroll',day,env),allowed);
- }
- assert.equal(canPublishForMode(s,'launch-02-scroll',tomorrow,{}),true);
-});

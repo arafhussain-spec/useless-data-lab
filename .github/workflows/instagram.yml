@@ -10,7 +10,7 @@ on:
         required: true
         default: preview
         type: choice
-        options: [preview, verify, publish, publish-second-test]
+        options: [preview, verify, publish]
 
 concurrency:
   group: udl-posting
@@ -31,8 +31,7 @@ jobs:
       IG_API_VERSION: ${{ vars.IG_API_VERSION }}
       IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
       VERIFY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}
-      UDL_SECOND_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'publish-second-test' }}
-      LIVE: ${{ vars.UDL_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish-second-test')) }}
+      LIVE: ${{ vars.UDL_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
