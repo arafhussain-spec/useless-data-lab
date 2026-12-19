@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-19T15:55:23.554Z",
+  "id": "launch-04-coffee",
+  "title": "The Suspiciously Expensive Cup",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "assumptions",
+      "passed": true,
+      "detail": "Finite, explicit input assumptions and independent arithmetic"
+    },
+    {
+      "check": "independent_math",
+      "passed": true,
+      "detail": "Launch caption agrees with independently recomputed headline"
+    },
+    {
+      "check": "claim_disclosure",
+      "passed": true,
+      "detail": "Launch caption explicitly distinguishes the result from observed data"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: creative/posters/01_the_suspiciously_expensive_cup.png"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed model or original campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Valid, non-repeated feed image or carousel files"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    }
+  ],
+  "provenance": {
+    "kind": "illustrative_model",
+    "rationale": "Everyday coffee breaks converted into an annual time budget.",
+    "inputs": {
+      "cups": 3,
+      "minutes": 8,
+      "days": 300
+    },
+    "claim": "120 hours",
+    "unit": "hours",
+    "independent": 120,
+    "source": "Original UDL launch campaign, internally authored assumptions and source artwork; no external empirical dataset."
+  },
+  "fingerprint": "24a7b83e4170264f05e9e36544ddf422ab84697465c1626e5ea0d81b77cded14",
+  "record_hash": "6a72f14a6d9925fd8e54bf5ffa507d9e1fe1bef672e115fba93d75beb17c1427",
+  "caption_sha256": "9e27f18edbf16871a69513a639c50d176496360f6541eb36e536fc6b4bbd4632",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "0e840c019c11ef2d1d0bb9e3f33b333d205a36e3fe1fa5d46ad303fdb1ca0be0"
+  },
+  "limitation": "Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
+}
