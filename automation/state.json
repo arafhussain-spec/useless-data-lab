@@ -51,12 +51,14 @@
       "published_at": "2026-12-19T16:12:39.558Z"
     },
     "launch-06-queue": {
-      "status": "in_flight",
+      "status": "published",
       "title": "The Queue Time Tax",
       "fingerprint": "73da93bdebde1ca92474af165743b067b5ffa0997815e4ed70b09a947af4604f",
       "review_sha256": "b516c1ff80385b763ca8e74082cf914c30c741443eab346923882f38be646ce0",
       "claimed_at": "2026-12-19T23:32:49.462Z",
-      "run_id": "50554210412"
+      "run_id": "50554210412",
+      "media_id": "17949183747376473",
+      "published_at": "2026-12-19T23:33:03.643Z"
     }
   }
 }
