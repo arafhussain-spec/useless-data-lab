@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-19T02:50:35.430Z",
+  "id": "launch-02-scroll",
+  "title": "The Scrolling Expedition",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "assumptions",
+      "passed": true,
+      "detail": "Finite, explicit input assumptions and independent arithmetic"
+    },
+    {
+      "check": "independent_math",
+      "passed": true,
+      "detail": "Launch caption agrees with independently recomputed headline"
+    },
+    {
+      "check": "claim_disclosure",
+      "passed": true,
+      "detail": "Launch caption explicitly distinguishes the result from observed data"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: creative/editorial/01_scrolling_expedition.png"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed model or original campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Valid, non-repeated feed image or carousel files"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    }
+  ],
+  "provenance": {
+    "kind": "illustrative_model",
+    "rationale": "Everyday digital motion as a distance calculation.",
+    "inputs": {
+      "swipes": 300,
+      "cm": 6,
+      "days": 365
+    },
+    "claim": "6.57 km",
+    "unit": "km",
+    "independent": 6.57,
+    "source": "Original UDL launch campaign, internally authored assumptions and source artwork; no external empirical dataset."
+  },
+  "fingerprint": "eec722fbd6f8682da07c1540cebd6735ff8253a58aae3a702d0f6f1bb2b7f87c",
+  "record_hash": "4c0b0f2e8c37300b8d60a13df57d2094e6346735deb1ba5774bfab665a306e3b",
+  "caption_sha256": "6a78ec58fb0a55d52b5c7fc38764e8e85a8004190132601f878ae617b0323508",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "4b6cee2c64b27cf7970065e8ea4afc8e2b4be0bfce04609fc6331e1530df3e48"
+  },
+  "limitation": "Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
+}
