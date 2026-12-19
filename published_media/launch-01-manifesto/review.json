@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-19T02:45:45.966Z",
+  "id": "launch-01-manifesto",
+  "title": "Data nobody asked for",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "editorial_only",
+      "passed": true,
+      "detail": "Brand introduction contains no numeric research claim"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: automation/launch/manifesto.png"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed model or original campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Valid, non-repeated feed image or carousel files"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    }
+  ],
+  "provenance": {
+    "kind": "editorial",
+    "rationale": "Brand introduction and scientific-satire manifesto; no measured-data claim.",
+    "independent": null,
+    "source": "Original UDL launch campaign, internally authored assumptions and source artwork; no external empirical dataset."
+  },
+  "fingerprint": "c88251ed2511867b944a08529e3ee626d3847e2b81249e2d8c2652c6f19e8562",
+  "record_hash": "5b9c8ba88a2f4b1f1efa1f7f8e0b40765db191b414b944a4ab39626847449c34",
+  "caption_sha256": "a72e0c7d58370541a349bbe3ba32eab368a03f1865bb9716d60715742305d347",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "0f1f7aef14e03fb17674a50890dcbf4b7874f159aa1c37640e9400f22b2711af"
+  },
+  "limitation": "Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
+}
