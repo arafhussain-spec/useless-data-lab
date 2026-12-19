@@ -31,12 +31,14 @@
       "published_at": "2026-12-19T15:47:19.934Z"
     },
     "launch-04-coffee": {
-      "status": "in_flight",
+      "status": "published",
       "title": "The Suspiciously Expensive Cup",
       "fingerprint": "24a7b83e4170264f05e9e36544ddf422ab84697465c1626e5ea0d81b77cded14",
       "review_sha256": "18088f5572c4f9a362f7eabb6c96fc80df852e4b335ad6f5871bedcbbcb46997",
       "claimed_at": "2026-12-19T15:55:23.555Z",
-      "run_id": "50507708317"
+      "run_id": "50507708317",
+      "media_id": "17890682559503456",
+      "published_at": "2026-12-19T15:55:35.430Z"
     }
   }
 }
