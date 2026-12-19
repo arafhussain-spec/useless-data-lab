@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-19T23:32:49.461Z",
+  "id": "launch-06-queue",
+  "title": "The Queue Time Tax",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "assumptions",
+      "passed": true,
+      "detail": "Finite, explicit input assumptions and independent arithmetic"
+    },
+    {
+      "check": "independent_math",
+      "passed": true,
+      "detail": "Launch caption agrees with independently recomputed headline"
+    },
+    {
+      "check": "claim_disclosure",
+      "passed": true,
+      "detail": "Launch caption explicitly distinguishes the result from observed data"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: examples/UDL_waiting_instagram.png"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed model or original campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Valid, non-repeated feed image or carousel files"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    }
+  ],
+  "provenance": {
+    "kind": "illustrative_model",
+    "rationale": "Waiting time aggregated across an explicitly hypothetical year.",
+    "inputs": {
+      "queues": 4,
+      "minutes": 7,
+      "days": 250
+    },
+    "claim": "116.7 hours",
+    "unit": "hours",
+    "independent": 116.66666666666667,
+    "source": "Original UDL launch campaign, internally authored assumptions and source artwork; no external empirical dataset."
+  },
+  "fingerprint": "73da93bdebde1ca92474af165743b067b5ffa0997815e4ed70b09a947af4604f",
+  "record_hash": "73ed56252ef38c61b5776616c0e42508c598265ef223b9c18ca394ec0b8e2ec5",
+  "caption_sha256": "e99ef4ee5392cacadb210a96b4335977da6a64b03530b44880b5e68b2aebb530",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "95c16117805c2f87cc7c6ccc1681c894ecef8f01a0bcd19d09ba14acdc19c279"
+  },
+  "limitation": "Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
+}

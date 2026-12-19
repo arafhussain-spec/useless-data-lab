@@ -1,8 +1,8 @@
 {
-  "id": "launch-05-coin",
-  "folder": "published_media/launch-05-coin",
-  "title": "The Coin Conspiracy",
-  "caption": "Five heads in a row looks suspicious. Across 50 independent sequences of five fair coin tosses, the chance of at least one all-heads sequence is about 79.56%. Exact probability; no actual experiment. #UselessDataLabs #Probability #Statistics",
+  "id": "launch-06-queue",
+  "folder": "published_media/launch-06-queue",
+  "title": "The Queue Time Tax",
+  "caption": "Four queues a day, seven minutes each: 116.7 hours per year under a scenario of 250 such days. Not measured waiting times. #UselessDataLabs #EverydayMath #DataVisualization",
   "media": [
     "01.jpg"
   ]
