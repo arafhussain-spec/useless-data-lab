@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-19T15:46:22.601Z",
+  "id": "launch-03-socks",
+  "title": "The Curious Case of the Missing Socks",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "assumptions",
+      "passed": true,
+      "detail": "Finite, explicit input assumptions and independent arithmetic"
+    },
+    {
+      "check": "independent_math",
+      "passed": true,
+      "detail": "Launch caption agrees with independently recomputed headline"
+    },
+    {
+      "check": "claim_disclosure",
+      "passed": true,
+      "detail": "Launch caption explicitly distinguishes the result from observed data"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: creative/carousels/the-sock-conspiracy/01_cover.png"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: creative/carousels/the-sock-conspiracy/02_evidence.png"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: creative/carousels/the-sock-conspiracy/03_vanishing_act.png"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: creative/carousels/the-sock-conspiracy/04_result.png"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: creative/carousels/the-sock-conspiracy/05_conclusion.png"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed model or original campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Valid, non-repeated feed image or carousel files"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "02.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "03.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "04.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "05.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    }
+  ],
+  "provenance": {
+    "kind": "illustrative_model",
+    "rationale": "Laundry mystery illustrates an independent probability model.",
+    "inputs": {
+      "pairs": 12,
+      "p": 0.02,
+      "washes": 20
+    },
+    "claim": "5.35",
+    "unit": "expected intact pairs",
+    "independent": 5.348404847411409,
+    "source": "Original UDL launch campaign, internally authored assumptions and source artwork; no external empirical dataset."
+  },
+  "fingerprint": "2666e5de0684b64c490f683b3099a8de1619bbc4bd9a451bd823e688513d8129",
+  "record_hash": "8794d8b00430fce7c15cb5ce369213a5622a5ff3135cb2514dddb17776cc858d",
+  "caption_sha256": "34e4f0ca893ecb4e92248d47a43db856e1d5cfb8b4b59094b93f56baed8f24a5",
+  "media_order": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "d78321c9ea42997150307b35e2f393e055391bda2dc4941a00fd5b3183dd336f",
+    "02.jpg": "d84efa525bb500f49718426f2777bf6854726f3934c87ce9b2b4f2e04ea02d4a",
+    "03.jpg": "682987b2540b5d20ec9a1b861eafddef0ad1ebbec596252ade248f8cb160c0d8",
+    "04.jpg": "abfe0a07560b05f3d0b146f47b026c4294fc3021b8f0603fd623a613d85cee8b",
+    "05.jpg": "289948beadacd13588d9f1a78eb530d7c7d6d7c714ca3be4fd5800bff4ecbeb5"
+  },
+  "limitation": "Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
+}

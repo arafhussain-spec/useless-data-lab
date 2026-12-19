@@ -1,0 +1,12 @@
+{
+  "id": "launch-03-socks",
+  "title": "The Curious Case of the Missing Socks",
+  "caption": "Start with 12 matching pairs. Assume each individual sock has an independent 2% chance of disappearing per wash. After 20 washes, the expected number of intact pairs is 5.35. Expected values average hypothetical repetitions, not fractional physical socks. No actual laundry experiment was conducted. #UselessDataLabs #Probability #SockMystery",
+  "media": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ]
+}

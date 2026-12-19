@@ -19,6 +19,14 @@
       "run_id": "50433973921",
       "media_id": "18140165551679032",
       "published_at": "2026-12-19T02:50:49.495Z"
+    },
+    "launch-03-socks": {
+      "status": "in_flight",
+      "title": "The Curious Case of the Missing Socks",
+      "fingerprint": "2666e5de0684b64c490f683b3099a8de1619bbc4bd9a451bd823e688513d8129",
+      "review_sha256": "d3ff0e5207bdef00f60ba941f5e57e9f4fec31ce9a3921a82e03355be114de17",
+      "claimed_at": "2026-12-19T15:46:22.602Z",
+      "run_id": "50506792153"
     }
   }
 }
