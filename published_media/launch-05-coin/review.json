@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-19T16:12:25.479Z",
+  "id": "launch-05-coin",
+  "title": "The Coin Conspiracy",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "assumptions",
+      "passed": true,
+      "detail": "Finite, explicit input assumptions and independent arithmetic"
+    },
+    {
+      "check": "independent_math",
+      "passed": true,
+      "detail": "Launch caption agrees with independently recomputed headline"
+    },
+    {
+      "check": "claim_disclosure",
+      "passed": true,
+      "detail": "Launch caption explicitly distinguishes the result from observed data"
+    },
+    {
+      "check": "asset_provenance",
+      "passed": true,
+      "detail": "Original approved source image matches its SHA-256: examples/UDL_coins_instagram.png"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed model or original campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Valid, non-repeated feed image or carousel files"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    }
+  ],
+  "provenance": {
+    "kind": "illustrative_model",
+    "rationale": "A fair-coin probability example explains coincidences.",
+    "inputs": {
+      "trials": 50,
+      "heads": 5
+    },
+    "claim": "79.56%",
+    "unit": "percent",
+    "independent": 79.55506304323649,
+    "source": "Original UDL launch campaign, internally authored assumptions and source artwork; no external empirical dataset."
+  },
+  "fingerprint": "6bf5012f2f4dcd70ce462aeb72c1be4bade76c0ea5e8f42d2dfd0f6b30303868",
+  "record_hash": "00c1b1b0f7675855fff8891c817e57f5596e9521693f1fe0f2789a4a1d25f6a6",
+  "caption_sha256": "15fe300821dc3ddd2dd61a522ebff160b273f29b098ced4391b90d149c5b2732",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "3d271f62637adfc15cd8bf81e67474d00a495ab59ceb36a4050638af4fa76b39"
+  },
+  "limitation": "Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
+}

@@ -39,6 +39,14 @@
       "run_id": "50507708317",
       "media_id": "17890682559503456",
       "published_at": "2026-12-19T15:55:35.430Z"
+    },
+    "launch-05-coin": {
+      "status": "in_flight",
+      "title": "The Coin Conspiracy",
+      "fingerprint": "6bf5012f2f4dcd70ce462aeb72c1be4bade76c0ea5e8f42d2dfd0f6b30303868",
+      "review_sha256": "85f96c6047a13ef9b2c23d4ffb0d6173de09dcc947062192057afd59e8735fe1",
+      "claimed_at": "2026-12-19T16:12:25.479Z",
+      "run_id": "50509457053"
     }
   }
 }
