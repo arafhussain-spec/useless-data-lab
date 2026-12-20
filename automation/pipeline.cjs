@@ -12,6 +12,12 @@ function istanbulDay(value){
 function canPublishToday(state,now=new Date()){
  const today=istanbulDay(now);return !Object.values(state.posts||{}).some(x=>x.status==='published'&&x.published_at&&istanbulDay(x.published_at)===today)
 }
+// Owner-authorized one-time manual exception: exact post, date and previous confirmation.
+function authorizedExtra(state,post,now=new Date()){
+ const today=istanbulDay(now);
+ const daily=Object.entries(state.posts||{}).filter(([,x])=>x.status==='published'&&x.published_at&&istanbulDay(x.published_at)===today);
+ return process.env.GITHUB_EVENT_NAME==='workflow_dispatch' && today==='2026-12-20' && post?.id==='model-001' && state.posts['model-001']?.status!=='published' && daily.length===1 && daily[0][0]==='launch-06-queue';
+}
 function quarantine(post,report){
  const minimal={id:post.id,title:post.title,decision:'BLOCKED',errors:report.errors||['Checkpoint failure'],reviewed_at:new Date().toISOString()};
  fs.writeFileSync(failurePath,JSON.stringify(minimal,null,2)+'\n');
@@ -20,7 +26,7 @@ function quarantine(post,report){
 async function prepare({live=false,dryDir='automation-preview'}={}){
  fs.rmSync(failurePath,{force:true});
  const state=load(),post=next(state);if(!post){console.log('Queue exhausted; no post generated.');return null}
- if(live&&!canPublishToday(state)){console.log('One post already confirmed today (Istanbul); skip.');return null}
+ if(live&&!canPublishToday(state)&&!authorizedExtra(state,post)){console.log('One post already confirmed today (Istanbul); skip.');return null}
  let prelim;try{prelim=preflight(post,state)}catch{quarantine(post,{errors:['Unverifiable or invalid assumptions/source metadata']})}
  if(prelim.errors.length)quarantine(post,prelim);
  const dir=path.join(root,live?'published_media':dryDir,post.id);
