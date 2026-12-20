@@ -1,5 +1,5 @@
 const fs=require('node:fs'),path=require('node:path');
-const {load,reconcile,canPublishToday,istanbulDay}=require('./pipeline.cjs');
+const {load,reconcile,canPublishToday}=require('./pipeline.cjs');
 const {verifyArchive,sha256}=require('./review.cjs');
 const root=path.resolve(__dirname,'..');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -66,12 +66,6 @@ async function waitForPublicJpeg(url,expectedHash){
  for(let i=0;i<8;i++){try{const r=await fetch(url,{signal:AbortSignal.timeout(15000)});if(r.ok){const b=new Uint8Array(await r.arrayBuffer());if(b[0]===255&&b[1]===216&&b.length<8e6&&sha256(b)===expectedHash)return}}catch{}await sleep(4000)}
  throw Error('Published media unavailable over public HTTPS; stop before Meta publishing.')
 }
-// Owner-authorized one-time manual exception; only the identified in-flight post.
-function authorizedExtra(state,current,now=new Date()){
- const today=istanbulDay(now);
- const daily=Object.entries(state.posts||{}).filter(([,x])=>x.status==='published'&&x.published_at&&istanbulDay(x.published_at)===today);
- return process.env.GITHUB_EVENT_NAME==='workflow_dispatch' && today==='2026-12-20' && current.id==='model-001' && state.posts[current.id]?.status==='in_flight' && daily.length===1 && daily[0][0]==='launch-06-queue';
-}
 async function main(){
  const api=client({token:process.env.IG_ACCESS_TOKEN,userId:process.env.IG_USER_ID,version:process.env.IG_API_VERSION,mode:process.env.IG_API_MODE});
  const account=await api.verifyAccount(process.env.IG_EXPECTED_USERNAME);
@@ -82,7 +76,7 @@ async function main(){
  if(state.posts[current.id].run_id!==process.env.GITHUB_RUN_ID)throw Error('Publication claim belongs to another run; reconcile manually');
  const repo=process.env.GITHUB_REPOSITORY,commit=process.env.MEDIA_COMMIT;
  if(!/^[\w.-]+\/[\w.-]+$/.test(repo||'')||!/^[a-f0-9]{40}$/.test(commit||'')||!/^published_media\/[a-z0-9-]+$/.test(current.folder))throw Error('Invalid media hosting configuration');
- if(!canPublishToday(state)&&!authorizedExtra(state,current))throw Error('Daily posting limit reached; reconcile the claim without publishing');
+ if(!canPublishToday(state))throw Error('Daily posting limit reached; reconcile the claim without publishing');
  const proof=await verifyArchive(current,path.join(root,current.folder),state.posts[current.id]);
  const urls=current.media.map(n=>{if(!/^\d\d\.jpg$/.test(n))throw Error('Invalid media name');return 'https://raw.githubusercontent.com/'+repo+'/'+commit+'/'+current.folder+'/'+n});
  for(let i=0;i<urls.length;i++)await waitForPublicJpeg(urls[i],proof.media_sha256[current.media[i]]);
