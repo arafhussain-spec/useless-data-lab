@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-20T17:02:55.236Z",
+  "reviewed_at": "2026-12-20T17:04:50.883Z",
   "id": "model-001",
   "title": "The Elevator Time Tax",
   "decision": "PASS",
@@ -96,7 +96,7 @@
     "01.jpg"
   ],
   "media_sha256": {
-    "01.jpg": "b204012d6057f8157c51ab9e01c6a8e548c5164b86ee2ec25343ccb0c10f718d"
+    "01.jpg": "418b67d8e17ec8e18102620d74d66f5f9f3482edddebb65978d11669a0ddd815"
   },
   "limitation": "Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
 }
