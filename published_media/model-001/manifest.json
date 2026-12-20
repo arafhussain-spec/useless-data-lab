@@ -1,0 +1,8 @@
+{
+  "id": "model-001",
+  "title": "The Elevator Time Tax",
+  "caption": "The Elevator Time Tax\n\n17.5 hours per year, under an intentionally simplified scenario. Assumptions: 6 elevator waits per active day; 42 seconds per action; 250 active days per year. Calculation: 6 × 42 seconds × 250 ÷ 3,600 = 17.5 hours.\n\nIllustrative calculation, not observed population data. #UselessDataLabs #EverydayMath #DataVisualization",
+  "media": [
+    "01.jpg"
+  ]
+}

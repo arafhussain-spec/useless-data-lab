@@ -59,6 +59,14 @@
       "run_id": "50554210412",
       "media_id": "17949183747376473",
       "published_at": "2026-12-19T23:33:03.643Z"
+    },
+    "model-001": {
+      "status": "in_flight",
+      "title": "The Elevator Time Tax",
+      "fingerprint": "cc8693093b2ba7e16b1d635e65385c5be58adb267a96adebb9a50ebed4576e88",
+      "review_sha256": "d50f91e1ba0b873685443e6a4a9dedf0a1f0398862ebb2ee2bfcfb0289ff8af6",
+      "claimed_at": "2026-12-20T17:02:55.237Z",
+      "run_id": "50654027769"
     }
   }
 }
