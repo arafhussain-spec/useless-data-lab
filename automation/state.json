@@ -61,12 +61,14 @@
       "published_at": "2026-12-19T23:33:03.643Z"
     },
     "model-001": {
-      "status": "in_flight",
+      "status": "published",
       "title": "The Elevator Time Tax",
       "fingerprint": "cc8693093b2ba7e16b1d635e65385c5be58adb267a96adebb9a50ebed4576e88",
       "review_sha256": "b38cb74f85ac6a116e454852e676ec9b33bb2d039d14a5ec70780f7e604d7456",
       "claimed_at": "2026-12-20T17:04:50.884Z",
-      "run_id": "50654251838"
+      "run_id": "50654251838",
+      "media_id": "17897582394618214",
+      "published_at": "2026-12-20T17:05:04.446Z"
     }
   }
 }
