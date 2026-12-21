@@ -99,6 +99,14 @@
       "run_id": "50850998461",
       "media_id": "18021616634751016",
       "published_at": "2026-12-21T16:54:03.479Z"
+    },
+    "fact-004": {
+      "status": "in_flight",
+      "title": "Where old electronics go",
+      "fingerprint": "ca752cf452846570e19c324b1f73c5cd11f9b579bd34e3b3dd792bb9aa885d91",
+      "review_sha256": "e108ae5bf5be978ad328f1ecb4ccc3c746d4eaced79221b21664b823fd08f1a4",
+      "claimed_at": "2026-12-21T22:39:30.052Z",
+      "run_id": "50916529340"
     }
   }
 }

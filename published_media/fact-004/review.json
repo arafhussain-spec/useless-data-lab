@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-21T22:39:30.051Z",
+  "id": "fact-004",
+  "title": "Where old electronics go",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved source-reviewed factual record or preserved historical editorial/model"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "source_origin",
+      "passed": true,
+      "detail": "Recognized primary or official institutional source over HTTPS"
+    },
+    {
+      "check": "source_locator",
+      "passed": true,
+      "detail": "Publisher, precise section and date of editorial source review"
+    },
+    {
+      "check": "evidence_scope",
+      "passed": true,
+      "detail": "Extracted evidence, explicit units/population/period or standard scope"
+    },
+    {
+      "check": "caption_quality",
+      "passed": true,
+      "detail": "Hook, explanation, scope/interpretation and exact source attribution in the reviewed caption"
+    },
+    {
+      "check": "readability",
+      "passed": true,
+      "detail": "Concise numerical result, context and two readable supporting lines"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed evidence record or historical campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Exact expected slide count and order"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg brand confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg title confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline value confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline context confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact one confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact two confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg source attribution confirmed in image pixels"
+    }
+  ],
+  "provenance": {
+    "kind": "source_reviewed_fact",
+    "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+    "source": {
+      "name": "ITU / UNITAR Global E-waste Monitor 2024",
+      "url": "https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-Waste-Monitor-2024.aspx",
+      "locator": "Key Findings & Statistics",
+      "reviewedOn": "2026-12-21"
+    },
+    "scope": "World electronic waste in 2022; formally documented collection and environmentally sound recycling",
+    "extracted_evidence": "The monitor estimates 62 billion kilograms of e-waste generated in 2022 and records documented formal collection and recycling at 22.3%.",
+    "classification": "observed",
+    "inputs": {
+      "scope": "World electronic waste in 2022; formally documented collection and environmentally sound recycling"
+    },
+    "derivation": null
+  },
+  "fingerprint": "ca752cf452846570e19c324b1f73c5cd11f9b579bd34e3b3dd792bb9aa885d91",
+  "record_hash": "5880084669312552fd59815957d26202cdd51fe9a5d3340dbce797103bed2113",
+  "caption_sha256": "e920e30300efd53e8506aeb1631557efb6e35b59eb6b5a6e2c7aee67717de45b",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "c5733bbe13ebd5957ed9aafa4dd1e93dcd6c2884e23c1540b15589e2f0df8df8"
+  },
+  "visual_checks": {
+    "01.jpg": [
+      {
+        "name": "brand",
+        "passed": true,
+        "missing": [],
+        "recognized": "USELESS DATA LABS DATA NOBODY ASKED FOR"
+      },
+      {
+        "name": "title",
+        "passed": true,
+        "missing": [],
+        "recognized": "Where old electronics go"
+      },
+      {
+        "name": "headline value",
+        "passed": true,
+        "missing": [],
+        "recognized": "22.3%"
+      },
+      {
+        "name": "headline context",
+        "passed": true,
+        "missing": [],
+        "recognized": "Documented formal recycling"
+      },
+      {
+        "name": "supporting fact one",
+        "passed": true,
+        "missing": [],
+        "recognized": "Generated: 62 billion kg"
+      },
+      {
+        "name": "supporting fact two",
+        "passed": true,
+        "missing": [],
+        "recognized": "Globally in 2022"
+      },
+      {
+        "name": "source attribution",
+        "passed": true,
+        "missing": [],
+        "recognized": "ITU / UNITAR Global E-waste Monitor 2024"
+      }
+    ]
+  },
+  "limitation": "Checks the exact source-reviewed record, evidence attribution, scope, supported calculation, caption and media bytes, plus critical text in actual JPEGs. Source extraction is editorially verified at review time; this automated integrity gate does not independently browse sources or guarantee semantic truth."
+}
