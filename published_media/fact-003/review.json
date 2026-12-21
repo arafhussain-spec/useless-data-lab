@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-21T16:53:50.016Z",
+  "id": "fact-003",
+  "title": "The television time gap",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved source-reviewed factual record or preserved historical editorial/model"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "source_origin",
+      "passed": true,
+      "detail": "Recognized primary or official institutional source over HTTPS"
+    },
+    {
+      "check": "source_locator",
+      "passed": true,
+      "detail": "Publisher, precise section and date of editorial source review"
+    },
+    {
+      "check": "evidence_scope",
+      "passed": true,
+      "detail": "Extracted evidence, explicit units/population/period or standard scope"
+    },
+    {
+      "check": "caption_quality",
+      "passed": true,
+      "detail": "Hook, explanation, scope/interpretation and exact source attribution in the reviewed caption"
+    },
+    {
+      "check": "readability",
+      "passed": true,
+      "detail": "Concise numerical result, context and two readable supporting lines"
+    },
+    {
+      "check": "derived_math",
+      "passed": true,
+      "detail": "Independent arithmetic reproduces the displayed result from cited values"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed evidence record or historical campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Exact expected slide count and order"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg brand confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg title confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline value confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline context confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact one confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact two confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg source attribution confirmed in image pixels"
+    }
+  ],
+  "provenance": {
+    "kind": "source_reviewed_fact",
+    "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+    "source": {
+      "name": "US Bureau of Labor Statistics, ATUS 2024",
+      "url": "https://www.bls.gov/news.release/archives/atus_06262025.htm",
+      "locator": "Leisure and Sports Activities in 2024",
+      "reviewedOn": "2026-12-21"
+    },
+    "scope": "2024 US time-use survey, average day, people aged 15 and over",
+    "extracted_evidence": "Watching TV averaged 2.6 hours per day; socializing and communicating averaged 35 minutes.",
+    "classification": "observed",
+    "inputs": {
+      "numerator": 156,
+      "denominator": 35
+    },
+    "derivation": {
+      "op": "ratio",
+      "inputs": {
+        "numerator": 156,
+        "denominator": 35
+      },
+      "result": 4.5,
+      "decimals": 1
+    }
+  },
+  "fingerprint": "39c0420268feccd5d57e218060344bdbb30c58f50dba2ec70c6f8367e1951d64",
+  "record_hash": "355984b65da056a4b1a1a3055553321461ce45e70f3d1182d9139f69bff42f28",
+  "caption_sha256": "a484e33457677f03e8f180699ee235377cae9ada8ee6dd6e55aa6f49ffaf9693",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "0549a941d8e6f99398df09a15b758c007eea803a82d7df5f9a03bae2835bd91a"
+  },
+  "visual_checks": {
+    "01.jpg": [
+      {
+        "name": "brand",
+        "passed": true,
+        "missing": [],
+        "recognized": "USELESS DATA LABS DATA NOBODY ASKED FOR"
+      },
+      {
+        "name": "title",
+        "passed": true,
+        "missing": [],
+        "recognized": "The television time gap"
+      },
+      {
+        "name": "headline value",
+        "passed": true,
+        "missing": [],
+        "recognized": "4.5 times"
+      },
+      {
+        "name": "headline context",
+        "passed": true,
+        "missing": [],
+        "recognized": "Approx. TV to socializing ratio"
+      },
+      {
+        "name": "supporting fact one",
+        "passed": true,
+        "missing": [],
+        "recognized": "TV: 156 min per day"
+      },
+      {
+        "name": "supporting fact two",
+        "passed": true,
+        "missing": [],
+        "recognized": "Socializing: 35 min per day"
+      },
+      {
+        "name": "source attribution",
+        "passed": true,
+        "missing": [],
+        "recognized": "US Bureau of Labor Statistics, ATUS 2024"
+      }
+    ]
+  },
+  "limitation": "Checks the exact source-reviewed record, evidence attribution, scope, supported calculation, caption and media bytes, plus critical text in actual JPEGs. Source extraction is editorially verified at review time; this automated integrity gate does not independently browse sources or guarantee semantic truth."
+}

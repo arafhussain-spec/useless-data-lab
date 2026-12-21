@@ -1,8 +1,8 @@
 {
-  "id": "fact-002",
-  "folder": "published_media/fact-002",
-  "title": "A QR code can survive damage",
-  "caption": "Ever scanned a QR code with a logo in the middle or a smudge across it? That tiny square has a backup plan.\n\nQR codes include error-correction data alongside the useful information. At their strongest correction level, roughly 30% of codewords can be recovered. A codeword is a unit of encoded data, not an area of the printed design.\n\nThat does not mean every code survives losing 30% of its surface. The location and pattern of damage matter.\n\nA little redundancy is what makes a damaged pattern readable.\n\nSource: DENSO WAVE QR Code specification | https://www.qrcode.com/en/about/\n\n#UselessDataLabs #DataDiscovery",
+  "id": "fact-003",
+  "folder": "published_media/fact-003",
+  "title": "The television time gap",
+  "caption": "We often say we have no time to catch up. The clock tells a more interesting story.\n\nIn the 2024 American Time Use Survey, people aged 15 and over averaged 156 minutes watching television and 35 minutes socializing and communicating per day. That is roughly 4.5 times as much time watching TV.\n\nThese are US population averages across all survey days, not the habits of every individual. They describe how time was spent, not why.\n\nWhich of those two numbers surprised you more?\n\nSource: US Bureau of Labor Statistics, ATUS 2024 | https://www.bls.gov/news.release/archives/atus_06262025.htm\n\n#UselessDataLabs #DataDiscovery",
   "media": [
     "01.jpg"
   ]
