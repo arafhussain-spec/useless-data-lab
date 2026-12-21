@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-21T13:15:54.195Z",
+  "id": "fact-001",
+  "title": "The penny that lost money",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved source-reviewed factual record or preserved historical editorial/model"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "source_origin",
+      "passed": true,
+      "detail": "Recognized primary or official institutional source over HTTPS"
+    },
+    {
+      "check": "source_locator",
+      "passed": true,
+      "detail": "Publisher, precise section and date of editorial source review"
+    },
+    {
+      "check": "evidence_scope",
+      "passed": true,
+      "detail": "Extracted evidence, explicit units/population/period or standard scope"
+    },
+    {
+      "check": "caption_quality",
+      "passed": true,
+      "detail": "Hook, explanation, scope/interpretation and exact source attribution in the reviewed caption"
+    },
+    {
+      "check": "readability",
+      "passed": true,
+      "detail": "Concise numerical result, context and two readable supporting lines"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed evidence record or historical campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Exact expected slide count and order"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg brand confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg title confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline value confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline context confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact one confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact two confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg source attribution confirmed in image pixels"
+    }
+  ],
+  "provenance": {
+    "kind": "source_reviewed_fact",
+    "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+    "source": {
+      "name": "US Mint FY 2024 Annual Report",
+      "url": "https://www.usmint.gov/content/dam/usmint/reports/2024-annual-report.pdf#page=12",
+      "locator": "Circulating coinage, printed page 10",
+      "reviewedOn": "2026-12-21"
+    },
+    "scope": "US circulating coin unit costs, fiscal year 2024",
+    "extracted_evidence": "The report records a penny unit cost of 3.69 US cents and a nickel unit cost of 13.78 US cents in FY 2024.",
+    "classification": "observed",
+    "inputs": {
+      "scope": "US circulating coin unit costs, fiscal year 2024"
+    },
+    "derivation": null
+  },
+  "fingerprint": "61a4ec357f40fcf842b5e91138743ab6cb9c515160a060a6b655f2122c4e54f1",
+  "record_hash": "71b86b6feae4715b4ce1c9e5753a908756abc6b30e434a4c54e79b61e27385ce",
+  "caption_sha256": "8207c05144dba1068a601d5a3228241b6697f5e1db68fe266161fcffc76f2773",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "8fb7e67db8f5c4bf427817974bbf443fb7cefb8761e58a51681411f6aeb7aac2"
+  },
+  "visual_checks": {
+    "01.jpg": [
+      {
+        "name": "brand",
+        "passed": true,
+        "missing": [],
+        "recognized": "USELESS DATA LABS DATA NOBODY ASKED FOR"
+      },
+      {
+        "name": "title",
+        "passed": true,
+        "missing": [],
+        "recognized": "The penny that lost money"
+      },
+      {
+        "name": "headline value",
+        "passed": true,
+        "missing": [],
+        "recognized": "3.69 cents"
+      },
+      {
+        "name": "headline context",
+        "passed": true,
+        "missing": [],
+        "recognized": "Cost to issue one US penny"
+      },
+      {
+        "name": "supporting fact one",
+        "passed": true,
+        "missing": [],
+        "recognized": "Face value: 1 cent"
+      },
+      {
+        "name": "supporting fact two",
+        "passed": true,
+        "missing": [],
+        "recognized": "Fiscal year 2024"
+      },
+      {
+        "name": "source attribution",
+        "passed": true,
+        "missing": [],
+        "recognized": "US Mint FY 2024 Annual Report"
+      }
+    ]
+  },
+  "limitation": "Checks the exact source-reviewed record, evidence attribution, scope, supported calculation, caption and media bytes, plus critical text in actual JPEGs. Source extraction is editorially verified at review time; this automated integrity gate does not independently browse sources or guarantee semantic truth."
+}

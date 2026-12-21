@@ -69,6 +69,14 @@
       "run_id": "50654251838",
       "media_id": "17897582394618214",
       "published_at": "2026-12-20T17:05:04.446Z"
+    },
+    "fact-001": {
+      "status": "in_flight",
+      "title": "The penny that lost money",
+      "fingerprint": "61a4ec357f40fcf842b5e91138743ab6cb9c515160a060a6b655f2122c4e54f1",
+      "review_sha256": "b2b8e98c43576e7209bd66ae9e69a067e7a780df698cf9fc9887748f05ff59a8",
+      "claimed_at": "2026-12-21T13:15:54.196Z",
+      "run_id": "50808828482"
     }
   }
 }

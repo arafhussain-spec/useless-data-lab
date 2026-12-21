@@ -1,8 +1,8 @@
 {
-  "id": "model-001",
-  "folder": "published_media/model-001",
-  "title": "The Elevator Time Tax",
-  "caption": "The Elevator Time Tax\n\n17.5 hours per year, under an intentionally simplified scenario. Assumptions: 6 elevator waits per active day; 42 seconds per action; 250 active days per year. Calculation: 6 × 42 seconds × 250 ÷ 3,600 = 17.5 hours.\n\nIllustrative calculation, not observed population data. #UselessDataLabs #EverydayMath #DataVisualization",
+  "id": "fact-001",
+  "folder": "published_media/fact-001",
+  "title": "The penny that lost money",
+  "caption": "A penny has an extraordinary talent: losing money before anyone spends it.\n\nThe US Mint reported that issuing a one-cent coin cost 3.69 cents in fiscal year 2024. A five-cent nickel cost 13.78 cents. The smallest denomination was costing more than three times its face value.\n\nThe number stamped on a coin is its denomination, not the price of making and distributing it. Next time you see loose change, remember that distinction.\n\nSource: US Mint FY 2024 Annual Report | https://www.usmint.gov/content/dam/usmint/reports/2024-annual-report.pdf#page=12\n\n#UselessDataLabs #DataDiscovery",
   "media": [
     "01.jpg"
   ]
