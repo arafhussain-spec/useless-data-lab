@@ -91,12 +91,14 @@
       "published_at": "2026-12-21T13:31:42.706Z"
     },
     "fact-003": {
-      "status": "in_flight",
+      "status": "published",
       "title": "The television time gap",
       "fingerprint": "39c0420268feccd5d57e218060344bdbb30c58f50dba2ec70c6f8367e1951d64",
       "review_sha256": "3d16ca3fa8440779dbdeaa52f86511a47ca0fbcfbf02a954931b1c941c0eec00",
       "claimed_at": "2026-12-21T16:53:50.017Z",
-      "run_id": "50850998461"
+      "run_id": "50850998461",
+      "media_id": "18021616634751016",
+      "published_at": "2026-12-21T16:54:03.479Z"
     }
   }
 }
