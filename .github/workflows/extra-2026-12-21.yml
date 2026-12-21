@@ -1,0 +1,147 @@
+name: UDL one-time extra post (2026-12-21)
+on:
+  workflow_dispatch:
+concurrency:
+  group: udl-posting
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch && github.event_name == 'workflow_dispatch' && github.run_attempt == 1 && vars.UDL_AUTOPUBLISH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      UDL_AUTOPUBLISH: ${{ vars.UDL_AUTOPUBLISH }}
+      IG_API_MODE: ${{ vars.IG_API_MODE }}
+      IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
+      VERIFY_ONLY: 'false'
+      LIVE: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install explicit typefaces and OCR quality gate
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fonts-dejavu-core tesseract-ocr tesseract-ocr-eng
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - name: Verify exact Instagram account before claiming any post
+        if: env.LIVE == 'true' || env.VERIFY_ONLY == 'true'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node automation/instagram.cjs --verify
+      - name: Authorize exact next post for this run only
+        if: env.LIVE == 'true'
+        run: |
+          node <<'NODE'
+          const fs=require('node:fs'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+          const file='automation/pipeline.cjs',original=fs.readFileSync(file);
+          const sha=crypto.createHash('sha1').update('blob '+original.length+'\0').update(original).digest('hex');
+          assert.equal(sha,'84aeacb949de00412f537dd86665ce176402d7ad','Base pipeline changed; stop safely');
+          assert.equal(process.env.GITHUB_EVENT_NAME,'workflow_dispatch');
+          assert.equal(process.env.GITHUB_RUN_ATTEMPT,'1');
+          assert.match(process.env.GITHUB_RUN_ID,/^\d+$/);
+          const state=require('./automation/state.json'),pipe=require('./automation/pipeline.cjs');
+          assert.equal(pipe.istanbulDay(new Date()),'2026-12-21','One-time authorization expired');
+          assert.equal(Object.keys(state.posts).length,8);
+          assert.equal(state.posts['fact-001']?.media_id,'18137935621776134');
+          assert.equal(state.posts['fact-001']?.status,'published');
+          assert.equal(pipe.istanbulDay(state.posts['fact-001'].published_at),'2026-12-21');
+          assert.equal(pipe.canPublishToday(state),false,'Normal daily gate must still be active');
+          assert.equal(pipe.next(state).id,'fact-002','Next queue item changed; do not publish');
+          assert.equal(state.posts['fact-002'],undefined);
+          const needle='function canPublishToday(state,now=new Date()){';
+          const source=original.toString('utf8');assert.equal(source.split(needle).length,2);
+          fs.writeFileSync(file,source.replace(needle,needle+"\n // Single-use manual exception: exact date, post, previous media ID, and current run.\n if(process.env.GITHUB_EVENT_NAME==='workflow_dispatch'&&process.env.GITHUB_RUN_ATTEMPT==='1'&&/^\\d+$/.test(process.env.GITHUB_RUN_ID||'')&&istanbulDay(now)==='2026-12-21'){\n  const entries=Object.entries(state.posts||{}), prev=state.posts['fact-001'], target=state.posts['fact-002'];\n  const today=entries.filter(([,x])=>x.status==='published'&&istanbulDay(x.published_at)==='2026-12-21');\n  const flight=entries.filter(([,x])=>x.status==='in_flight');\n  if(prev?.status==='published'&&prev.media_id==='18137935621776134'&&today.length===1&&today[0][0]==='fact-001'&&((entries.length===8&&!target&&flight.length===0)||(entries.length===9&&target?.status==='in_flight'&&target.run_id===process.env.GITHUB_RUN_ID&&flight.length===1&&flight[0][0]==='fact-002')))return true;\n }\n"));
+          delete require.cache[require.resolve('./automation/pipeline.cjs')];
+          assert.equal(require('./automation/pipeline.cjs').canPublishToday(state),true,'Single-use guard must authorize only this exact state');
+          console.log('Owner authorized one additional reviewed item: fact-002; production daily limit unchanged.');
+          NODE
+      - name: Configure commit identity
+        if: env.LIVE == 'true'
+        run: |
+          set -eu
+          git config user.name "UDL publishing bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Prepare preview
+        if: env.LIVE != 'true' && env.VERIFY_ONLY != 'true'
+        run: npm run preview
+      - name: Save preview
+        if: env.LIVE != 'true' && env.VERIFY_ONLY != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: udl-post-preview
+          path: automation-preview/
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Editorial checkpoint, claim, and host public JPEGs
+        if: env.LIVE == 'true'
+        id: claim
+        run: |
+          set -eu
+          rm -f automation/current.json
+          node automation/pipeline.cjs prepare --live
+          if [ ! -f automation/current.json ]; then
+            echo "has_post=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add automation/state.json automation/current.json published_media
+          git commit -m "UDL: claim and stage next post"
+          git push
+          echo "has_post=true" >> "$GITHUB_OUTPUT"
+          echo "MEDIA_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Request review only if the editorial checkpoint blocks a post
+        if: failure() && (steps.claim.outcome == 'failure' || env.LIVE != 'true')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UDL_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -eu
+          test -f automation/review-failure.json || exit 0
+          POST_ID=$(node -p "JSON.parse(require('fs').readFileSync('automation/review-failure.json')).id")
+          case "$POST_ID" in *[!a-z0-9-]*|'') POST_ID="unrecognized-item" ;; esac
+          TITLE="UDL editorial checkpoint: $POST_ID"
+          EXISTING=$(gh issue list --repo "$UDL_REPO" --state open --search "$TITLE in:title" --json number,title | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const x=a.find(v=>v.title===process.argv[1]);if(x)console.log(x.number)' "$TITLE")
+          if [ -n "$EXISTING" ]; then
+            # One open review request per blocked item; no repeated issue spam.
+            echo "Existing review issue #$EXISTING"
+            exit 0
+          fi
+          printf '%s\n\n[Workflow details](%s)\n\n' 'The editorial gate blocked this item. Nothing was posted for this item. Please review the source provenance, relevance, calculation, media integrity and visible text.' "$RUN_URL" > /tmp/udl-review.md
+          node -e "const r=require('./automation/review-failure.json'); for (const e of r.errors) console.log('- '+e.replace(/@/g,'[at]'))" >> /tmp/udl-review.md
+          gh issue create --repo "$UDL_REPO" --title "$TITLE" --body-file /tmp/udl-review.md
+      - name: Publish with official Instagram API
+        if: env.LIVE == 'true' && steps.claim.outputs.has_post == 'true'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node automation/instagram.cjs
+      - name: Persist confirmed publication
+        if: env.LIVE == 'true' && steps.claim.outputs.has_post == 'true'
+        run: |
+          git add automation/state.json
+          git commit -m "UDL: record confirmed Instagram publication"
+          git push
+      - name: Report any publish-stage failure for reconciliation
+        if: failure() && steps.claim.outputs.has_post == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UDL_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -eu
+          POST_ID=$(node -p "JSON.parse(require('fs').readFileSync('automation/current.json')).id")
+          TITLE="UDL publication exception: $POST_ID"
+          EXISTING=$(gh issue list --repo "$UDL_REPO" --state open --search "$TITLE in:title" --json number,title | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const x=a.find(v=>v.title===process.argv[1]);if(x)console.log(x.number)' "$TITLE")
+          [ -z "$EXISTING" ] || exit 0
+          gh issue create --repo "$UDL_REPO" --title "$TITLE" --body "The publishing stage stopped. Verify the Instagram account and publication ledger before any retry. Workflow: $RUN_URL"
+
