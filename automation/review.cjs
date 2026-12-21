@@ -1,10 +1,11 @@
 /*
- Editorial gate: reviewed model scenarios and known launch assets only.
+ Editorial gate: source-reviewed facts and preserved historical models/launch assets.
  A reachable URL or an AI assertion is never treated as verified empirical evidence.
  */
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {loadImage}=require('@napi-rs/canvas');
 const {inspectImage}=require('./visual-check.cjs');
+const {factChecks}=require('./fact-check.cjs');
 const {catalog,calculate,formatNumber}=require('./catalog.cjs');
 const root=path.resolve(__dirname,'..');
 const registryPath=path.join(__dirname,'reviewed-catalog.json');
@@ -27,6 +28,10 @@ const notes={
  'launch-06-queue':{kind:'illustrative_model',rationale:'Waiting time aggregated across an explicitly hypothetical year.',inputs:{queues:4,minutes:7,days:250},claim:'116.7 hours',calculate:a=>a.queues*a.minutes*a.days/60,unit:'hours'}
 };
 function evidenceFor(p){
+ if(p.type==='fact'){
+  if(!p.source||!p.evidence||!p.scope||!['observed','standard'].includes(p.kind))return null;
+  return {kind:'source_reviewed_fact',rationale:'Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.',source:p.source,scope:p.scope,extracted_evidence:p.evidence,classification:p.kind,inputs:p.calc?.inputs||{scope:p.scope},derivation:p.calc||null};
+ }
  const n=notes[p.id];
  if(n){
   if(!p.files)return null;
@@ -57,16 +62,18 @@ function makeRecord(p){
  if(!evidence)throw Error('Unsupported evidence type for '+p.id);
  return {id:p.id,title:p.title,record_hash:digest(p),kind:evidence.kind,rationale:evidence.rationale,asset_hashes:Object.fromEntries((p.files||[]).map(a=>[a,fileDigest(safeAsset(a))]))};
 }
-function initialRegistry(){return {schema:1,policy:'Original UDL editorial and hypothetical model scenarios only. New or changed catalog entries require review before registry updates.',entries:Object.fromEntries(catalog.map(p=>[p.id,makeRecord(p)]))}}
+function initialRegistry(){return {schema:1,policy:'Source-reviewed factual discoveries are the active queue. Historical records are preserved for audit. Each new or changed entry requires review against original evidence before registry updates.',entries:Object.fromEntries(catalog.map(p=>[p.id,makeRecord(p)]))}}
 function preflight(post,state={posts:{}},reg=registry()){
  const errors=[],checks=[],evidence=evidenceFor(post),registered=reg.entries?.[post.id];
  const check=(ok,code,detail)=>{checks.push({check:code,passed:!!ok,detail});if(!ok)errors.push(code+': '+detail)};
  check(/^[a-z0-9-]+$/.test(post.id||'')&&typeof post.title==='string'&&post.title.length>=8&&post.title.length<=80,'identity','Valid topic ID and readable title');
  check(!!registered&&registered.record_hash===digest(post),'reviewed_content','Exact reviewed catalog record; unreviewed or modified topics are quarantined');
- check(!!evidence&&registered?.kind===evidence.kind,'source_classification','Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held');
+ check(!!evidence&&registered?.kind===evidence.kind,'source_classification','Approved source-reviewed factual record or preserved historical editorial/model');
  if(evidence){
   check(typeof registered?.rationale==='string'&&registered.rationale===evidence.rationale&&registered.rationale.length>20,'relevance','Reviewed connection to UDL everyday data, mathematics or scientific satire');
-  if(evidence.kind==='illustrative_model'){
+  if(evidence.kind==='source_reviewed_fact'){
+   for(const v of factChecks(post))check(v.ok,v.code,v.detail);
+  }else if(evidence.kind==='illustrative_model'){
    const a=evidence.inputs;
    const valid=Object.values(a).every(x=>Number.isFinite(x)&&x>0)&&Number.isFinite(evidence.independent)&&evidence.independent>=0;
    check(valid,'assumptions','Finite, explicit input assumptions and independent arithmetic');
@@ -95,8 +102,8 @@ async function review(post,rendered,dir,state,reg){
  const result=preflight(post,state,reg);
  const {checks,errors,evidence,fingerprint}=result;
  const check=(ok,code,detail)=>{checks.push({check:code,passed:!!ok,detail});if(!ok)errors.push(code+': '+detail)};
- const expectedCaption=post.type&&evidenceFor(post)?calculate(post).caption:post.caption;
- check(typeof rendered.caption==='string'&&rendered.caption===expectedCaption&&rendered.caption.length<=2000,'caption_integrity','Rendered caption exactly matches the reviewed model or original campaign');
+ const expectedCaption=post.type&&post.type!=='fact'&&evidenceFor(post)?calculate(post).caption:post.caption;
+ check(typeof rendered.caption==='string'&&rendered.caption===expectedCaption&&rendered.caption.length<=2000,'caption_integrity','Rendered caption exactly matches the reviewed evidence record or historical campaign');
  check(rendered.id===post.id&&rendered.title===post.title,'manifest_identity','Manifest represents the reviewed topic');
  const expectedCount=post.files?post.files.length:post.format==='carousel'?3:1;
  check(Array.isArray(rendered.media)&&rendered.media.length===expectedCount&&rendered.media.every((n,i)=>n===String(i+1).padStart(2,'0')+'.jpg'),'media_count','Exact expected slide count and order');
@@ -116,7 +123,7 @@ async function review(post,rendered,dir,state,reg){
   schema:1,reviewed_at:new Date().toISOString(),id:post.id,title:post.title,decision:errors.length?'BLOCKED':'PASS',errors,checks,
   provenance:evidence||{kind:'unverified',source:'No supported evidence; publication prohibited.'},
   fingerprint,record_hash:digest(post),caption_sha256:sha256(String(rendered.caption||'')),media_order:[...(rendered.media||[])],media_sha256:hashes,visual_checks:visual,
-  limitation:'Checks original reviewed assumptions, arithmetic, exact caption, asset bytes and OCR verification of critical text in generated JPEGs; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval.'
+  limitation:'Checks the exact source-reviewed record, evidence attribution, scope, supported calculation, caption and media bytes, plus critical text in actual JPEGs. Source extraction is editorially verified at review time; this automated integrity gate does not independently browse sources or guarantee semantic truth.'
  };
 }
 async function verifyArchive(current,dir,ledger,reg){

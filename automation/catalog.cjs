@@ -1,4 +1,5 @@
-// Every item is an explicitly hypothetical, reproducible model; no scraped or fabricated observations.
+// Historical scenarios remain available for audit and interactive tools only.
+const {facts}=require("./facts.cjs");
 const launch=[
  {id:'launch-01-manifesto',title:'Data nobody asked for',files:['automation/launch/manifesto.png'],caption:'Welcome to Useless Data Labs. Ridiculous questions. Legitimate mathematics. An independent institute devoted to profoundly unnecessary inquiry. #UselessDataLabs #DataArt #ScienceHumor'},
  {id:'launch-02-scroll',title:'The Scrolling Expedition',files:['creative/editorial/01_scrolling_expedition.png'],caption:'A tiny journey with every swipe. If you swipe 300 times per day, each movement covering 6 cm, your thumb travels an estimated 6.57 km annually. Illustrative calculation, not measured screen usage. #UselessDataLabs #DataVisualization #DigitalLife'},
@@ -72,7 +73,10 @@ const ideas=[
  ['count','The Infinite Checklist','Checklist items',15,1,280],
 ];
 const dynamic=ideas.map(([type,title,action,actions,amount,days],i)=>({id:'model-'+String(i+1).padStart(3,'0'),title,type,action,actions,amount,days,format:i%6===3?'carousel':i%2===1?'poster':'analytical'}));
-const catalog=[...launch,...dynamic];
+const legacyCatalog=[...launch,...dynamic];
+const catalog=[...legacyCatalog,...facts];
+// No silent fallback to old hypothetical topics when the verified queue runs dry.
+const activeCatalog=facts;
 const formatNumber=(n,d=2)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d});
 function calculate(p){
  if(!['time','distance','count'].includes(p.type)||![p.actions,p.amount,p.days].every(x=>Number.isFinite(x)&&x>0)||p.days>365)throw new Error('Invalid model '+p.id);
@@ -90,4 +94,4 @@ function calculate(p){
  const caption=p.title+'\n\n'+formatNumber(annual)+' '+unit+' per year, under an intentionally simplified scenario. Assumptions: '+assumptions+' Calculation: '+calculation+' = '+formatNumber(annual)+' '+unit+'.\n\nIllustrative calculation, not observed population data. #UselessDataLabs #EverydayMath #DataVisualization';
  return {study,input,result,annual,unit,amountUnit,calculation,assumptions,caption}
 }
-module.exports={catalog,calculate,formatNumber};
+module.exports={catalog,legacyCatalog,activeCatalog,calculate,formatNumber};

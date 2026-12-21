@@ -1,15 +1,15 @@
 # Useless Data Labs: Instagram automation
 
-This repository is deployed at https://arafhussain-spec.github.io/useless-data-lab/. The brand account @uselessdatalabs is created and professional. The Meta app is set up with Unified Login; authorization and the real-token test are still pending. Publishing is disabled until verification and explicit activation. No publication has been made.
+This repository is deployed at https://arafhussain-spec.github.io/useless-data-lab/. The brand account @uselessdatalabs is created and professional. The Meta app uses Unified Login. The current publication ledger records confirmed posts. The fact-first editorial revision does not change authorization, secrets, schedules or the automatic publishing control.
 
 ## Schedule and content
 
 - Proposed publish time: 18:17 Istanbul (UTC+3), daily (21:17 Bangladesh). GitHub scheduling can be delayed; the minutes are offset from the top of the hour.
-- Initial queue: six launch posts plus 60 distinct scenario topics = 66 posts, or 66 days at one post/day.
+- Active queue: 12 individually source-reviewed fact discoveries at launch. The previous six launch posts and 60 model records are preserved for audit; unused models are inactive.
 - Formats: illustrated launch posts, a five-slide launch carousel, recurring analytical graphics, typographic posters and three-slide carousels.
-- Every computed study produces a caption and 1080 × 1350 JPEG(s) from declared assumptions. No measured real-world data is invented.
+- Active discoveries use primary-source facts and bespoke captions; source, context and verified numeric result appear in 1080 × 1350 JPEGs. Historical calculator models remain explicitly hypothetical.
 - Source pictures are fixed original AI-generated illustrations in the launch collection. Later scenario art is template-based; fresh bespoke illustrations would require a separate visual-production service or new art assets.
-- The queue stops when exhausted rather than recycling topics. Add carefully reviewed, unique model entries to catalog.cjs to refill it. No paid AI API or social scheduler is needed for this prepared route.
+- The queue stops when exhausted rather than recycling topics. Refill facts.cjs with distinct discoveries after primary-source review, and add their approved hashes to reviewed-catalog.json. No fallback to the historical scenario catalog. No paid AI API or social scheduler is needed for this prepared route.
 
 ## Step 1: Create the brand account
 
@@ -78,11 +78,9 @@ To pause, set UDL_AUTOPUBLISH=false or disable the workflow in Actions. That sto
 
 Before any live claim, the publisher verifies the candidate against the reviewed catalog and original asset checksums. Each approved post has a machine-readable `review.json` containing the evidence classification, explicit inputs, independently computed result, relevance rationale, duplicate check, caption hash and exact JPEG hashes in carousel order. The gate is rerun before publishing, and the public media bytes must match those reviewed locally. An Istanbul calendar-day limit also stops a second confirmed post on the same day, including manual runs.
 
-**Source authentication:** The current queue contains original UDL hypothetical models and a brand editorial, not externally observed research. The math is recomputed independently and the presentation must clearly disclose hypothetical assumptions. No invented citations or real-world data claims pass this gate. Unreviewed topics, edited source assets and unsupported empirical claims are blocked.
+**Source authentication:** The active fact queue requires evidence reviewed against a primary institution or technical standard, a retrievable URL, precise locator, review date, extracted facts and scoped interpretation. The reviewed record and caption are pinned by hash; supported derived calculations are recomputed. The automated gate checks integrity and provenance metadata of already-reviewed content; it does not autonomously authenticate web claims. See [Fact-first operating policy](FACT-FIRST.md).
 
-For a future real-data post, establish a documented evidence adapter before allowing publication: authentic primary publisher, retrievable source URL and retrieval date, evidence extracted from the actual dataset or document, reproducible calculation, accurate scope/units, corroboration when necessary, and explicit source attribution in the caption. A reachable link alone is not proof of a factual claim. This version deliberately does **not** claim to independently authenticate external web sources.
-
-**Relevance and genuineness:** The initial catalog has a record-specific approved hash and relevance rationale. Exact duplicates and repeated published content fingerprints are blocked, as are changed captions, invalid images or changed carousel order. Human-level aesthetic quality, originality, contextual relevance, and prose truth cannot be guaranteed by software alone; the gate restricts automatic publishing to these reviewed original scenarios. New or modified topics must receive editorial review and a deliberate update to `automation/reviewed-catalog.json`. No automatic registry regeneration in production.
+**Relevance and genuineness:** Verified facts are selected from facts.cjs; approved registry records, captions and images are verified before publication, including OCR checks of the actual generated JPEG. Historical illustrative records and ledger entries remain available for audit, but do not auto-publish. New or changed topics must undergo evidence, editorial and rendering review before explicit registry updates.
 
 **Exceptions only:** A failed pre-publication checkpoint prevents the Instagram claim, records a sanitized failure reason, and opens a GitHub issue if Issues are enabled. A publish-stage exception also opens a reconciliation issue; never automatically retry an uncertain publish. Configure repository notifications to receive review alerts. No per-post approval is required for a passing topic. A blocked topic stops the queue until corrected; no silent bypass or fallback post.
 
@@ -100,7 +98,7 @@ If and only if you are certain the post was not published:
 
 Commit and push the reconciled ledger. Publish retries are not automatic, to avoid duplicate posts.
 
-Use Actions to inspect failures, authorization expiry, and content queue exhaustion. A manual token update or provider reauthorization may be needed periodically. Review queue quality and refill before the 66-day supply runs out.
+Use Actions to inspect failures, authorization expiry, and content queue exhaustion. A manual token update or provider reauthorization may be needed periodically. Review queue quality and refill before the 12-item initial factual supply runs out.
 
 ## Local testing
 

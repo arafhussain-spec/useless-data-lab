@@ -1,6 +1,6 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os');
 const {catalog}=require('../catalog.cjs'),{preflight,review,registry,verifyArchive,fileDigest}=require('../review.cjs'),{render}=require('../render.cjs'),{canPublishToday}=require('../pipeline.cjs');
-test('all 66 approved catalog topics pass provenance, relevance, calculation and uniqueness',()=>{for(const p of catalog){const r=preflight(p);assert.deepEqual(r.errors,[],p.id+JSON.stringify(r.errors));assert.ok(r.evidence.source);assert.ok(r.checks.length>=5)}});
+test('all approved catalog topics pass provenance, relevance, calculation and uniqueness',()=>{for(const p of catalog){const r=preflight(p);assert.deepEqual(r.errors,[],p.id+JSON.stringify(r.errors));assert.ok(r.evidence.source);assert.ok(r.checks.length>=5)}});
 test('gates modified assumptions, unknown empirical claims, and duplicate topics',()=>{
  const p=catalog.find(x=>x.type);assert.ok(preflight({...p,actions:p.actions+1}).errors.some(e=>e.includes('reviewed_content')));
  assert.ok(preflight({id:'made-up-study',title:'New Survey of People',type:'empirical',source:'https://example.test'}).errors.some(e=>e.includes('source_classification')));

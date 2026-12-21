@@ -1,10 +1,10 @@
-const fs=require('node:fs'),path=require('node:path'),{catalog}=require('./catalog.cjs'),{render}=require('./render.cjs');
+const fs=require('node:fs'),path=require('node:path'),{activeCatalog}=require('./catalog.cjs'),{render}=require('./render.cjs');
 const root=path.resolve(__dirname,'..'),statePath=path.join(__dirname,'state.json');
 const {preflight,review,fileDigest}=require('./review.cjs');
 const failurePath=path.join(__dirname,'review-failure.json');
 const load=()=>JSON.parse(fs.readFileSync(statePath,'utf8'));
 const save=state=>{const tmp=statePath+'.tmp';fs.writeFileSync(tmp,JSON.stringify(state,null,2)+'\n');fs.renameSync(tmp,statePath)};
-function next(state){const blocked=Object.entries(state.posts).find(([,x])=>x.status==='in_flight');if(blocked)throw Error('Unreconciled publication '+blocked[0]+'. Verify Instagram before another attempt.');return catalog.find(x=>state.posts[x.id]?.status!=='published')}
+function next(state){const blocked=Object.entries(state.posts).find(([,x])=>x.status==='in_flight');if(blocked)throw Error('Unreconciled publication '+blocked[0]+'. Verify Instagram before another attempt.');return activeCatalog.find(x=>state.posts[x.id]?.status!=='published')}
 function istanbulDay(value){
  const f=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul',year:'numeric',month:'2-digit',day:'2-digit'});
  const t=Object.fromEntries(f.formatToParts(new Date(value)).map(x=>[x.type,x.value]));return t.year+'-'+t.month+'-'+t.day;
@@ -21,7 +21,7 @@ async function prepare({live=false,dryDir='automation-preview'}={}){
  fs.rmSync(failurePath,{force:true});
  const state=load(),post=next(state);if(!post){console.log('Queue exhausted; no post generated.');return null}
  if(live&&!canPublishToday(state)){console.log('One post already confirmed today (Istanbul); skip.');return null}
- let prelim;try{prelim=preflight(post,state)}catch{quarantine(post,{errors:['Unverifiable or invalid assumptions/source metadata']})}
+ let prelim;try{prelim=preflight(post,state)}catch{quarantine(post,{errors:['Unverifiable source, calculation or editorial metadata']})}
  if(prelim.errors.length)quarantine(post,prelim);
  const dir=path.join(root,live?'published_media':dryDir,post.id);
  let rendered,report;

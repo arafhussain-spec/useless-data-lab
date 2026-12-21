@@ -38,7 +38,7 @@ Open [the creative gallery](creative/index.html) from the repository version to 
 
 ## Automated publishing
 
-The [Instagram automation setup guide](automation/SETUP.md) describes the disabled-by-default GitHub Actions pipeline, professional-account setup, 66-post queue, one post per Istanbul calendar day, automated editorial checkpoint, single-image and carousel publishing, and fail-closed posting ledger. The GitHub repository and brand Instagram account exist. The Meta app uses Unified Login; production authorization has not yet been verified and the automatic posting flag remains disabled.
+The [Instagram automation setup guide](automation/SETUP.md) describes the disabled-by-default GitHub Actions pipeline, professional-account setup, fact-first queue, one post per Istanbul calendar day, automated editorial checkpoint, single-image and carousel publishing, and fail-closed posting ledger. The current editorial policy is documented in [Fact-first operating policy](automation/FACT-FIRST.md). The older models remain available on the interactive website, but are not eligible for automatic Instagram publishing.
 
 ## Tests
 

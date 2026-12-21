@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "policy": "Original UDL editorial and hypothetical model scenarios only. New or changed catalog entries require review before registry updates.",
+  "policy": "Source-reviewed discoveries for active publishing; legacy hypothetical models retained for audit. New records require individual review against primary source evidence.",
   "entries": {
     "launch-01-manifesto": {
       "id": "launch-01-manifesto",
@@ -544,6 +544,102 @@
       "record_hash": "7476da510fa1565257cd9bac38c5750897a17ee65d48bc58ac2e38d8fab619f3",
       "kind": "illustrative_model",
       "rationale": "Everyday activity converted into a transparent cumulative count.",
+      "asset_hashes": {}
+    },
+    "fact-001": {
+      "id": "fact-001",
+      "title": "The penny that lost money",
+      "record_hash": "71b86b6feae4715b4ce1c9e5753a908756abc6b30e434a4c54e79b61e27385ce",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-002": {
+      "id": "fact-002",
+      "title": "A QR code can survive damage",
+      "record_hash": "68673c0877d83275d24f77101d178922683c63bfcccf295016ed5ed9750ba6d4",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-003": {
+      "id": "fact-003",
+      "title": "The television time gap",
+      "record_hash": "355984b65da056a4b1a1a3055553321461ce45e70f3d1182d9139f69bff42f28",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-004": {
+      "id": "fact-004",
+      "title": "Where old electronics go",
+      "record_hash": "5880084669312552fd59815957d26202cdd51fe9a5d3340dbce797103bed2113",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-005": {
+      "id": "fact-005",
+      "title": "The biggest food waste location",
+      "record_hash": "ed5bcdb7132c760ee1abec4c4b0614c789ae5dc65987991c5dbb6b0d74838d84",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-006": {
+      "id": "fact-006",
+      "title": "The missing leap years",
+      "record_hash": "cd49c6e51c28a361764cbeb32611ead1f15d84f96ea715b2ac215014212c054d",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-007": {
+      "id": "fact-007",
+      "title": "The invisible mail conveyor",
+      "record_hash": "2476856c9ac2c576d1602d241d05b4196ce19a44e8aade3fab8edb461622bbe7",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-008": {
+      "id": "fact-008",
+      "title": "A sunrise every 90 minutes",
+      "record_hash": "47bd9d14a7ed63bf1a07638d879095a32c19f51f06c07de723d5807578c9094e",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-009": {
+      "id": "fact-009",
+      "title": "What is inside one second?",
+      "record_hash": "1307532e156fb870ed4f2441493fbaaf75eceb777c1776d908024f321f5b6afb",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-010": {
+      "id": "fact-010",
+      "title": "The sky holds more water than rivers",
+      "record_hash": "174685a1f31f9a5b6ade6dc600600ac8eb392b0402660dc42dbcecb540c2a545",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-011": {
+      "id": "fact-011",
+      "title": "Air travel is a counting problem",
+      "record_hash": "0cc5392d34d1fdd60b0b29bedcd0fb7b7653f9d9ffd818a42fdd0a741a479476",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+      "asset_hashes": {}
+    },
+    "fact-012": {
+      "id": "fact-012",
+      "title": "The barcode digit with a job",
+      "record_hash": "a37490050f68cd0f8c97762e4636f6d3545b58fb582d83fe4ec7cd1ffb3ab872",
+      "kind": "source_reviewed_fact",
+      "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
       "asset_hashes": {}
     }
   }

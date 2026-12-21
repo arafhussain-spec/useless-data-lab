@@ -14,6 +14,15 @@ function fuzzyTitle(actual,expected){
  return [...a].filter((ch,i)=>ch!==b[i]).length<=1;
 }
 function regions(post,i){
+ if(post.type==='fact')return [
+  {name:'brand',x:137,y:55,w:880,h:67,expected:['USELESS DATA LABS'],psm:6},
+  {name:'title',x:55,y:226,w:970,h:276,expected:[post.title],psm:6},
+  {name:'headline value',x:85,y:559,w:920,h:162,expected:[post.hero],psm:7},
+  {name:'headline context',x:84,y:733,w:924,h:65,expected:[post.heroLabel],psm:7},
+  {name:'supporting fact one',x:79,y:900,w:931,h:70,expected:[post.detail[0]],psm:7},
+  {name:'supporting fact two',x:79,y:1028,w:931,h:70,expected:[post.detail[1]],psm:7},
+  {name:'source attribution',x:55,y:1208,w:970,h:63,expected:[post.source.name],psm:7}
+ ];
  const d=calculate(post),annual=formatNumber(d.annual)+' '+d.unit;
  const zone=(name,x,y,w,h,expected,psm=6)=>({name,x,y,w,h,expected,psm});
  const brand=zone('brand',140,55,880,62,['USELESS DATA LABS']);
