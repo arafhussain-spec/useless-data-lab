@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-21T12:09:50.984Z",
+  "id": "model-001",
+  "title": "The Elevator Time Tax",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved original editorial or explicitly hypothetical mathematical model; empirical claims are unsupported and held"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "assumptions",
+      "passed": true,
+      "detail": "Finite, explicit input assumptions and independent arithmetic"
+    },
+    {
+      "check": "independent_math",
+      "passed": true,
+      "detail": "Independent unit conversion agrees with all calculated annual and chart values"
+    },
+    {
+      "check": "claim_disclosure",
+      "passed": true,
+      "detail": "Caption states the modeled result and explicitly disclaims observation"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed model or original campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Exact expected slide count and order"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg brand confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg title confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline value confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg assumptions confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg disclosure confirmed in image pixels"
+    }
+  ],
+  "provenance": {
+    "kind": "illustrative_model",
+    "rationale": "Everyday activity converted into a transparent time budget.",
+    "source": "Original UDL hypothetical scenario in automation/catalog.cjs; no external empirical dataset.",
+    "inputs": {
+      "actions": 6,
+      "amount": 42,
+      "days": 250
+    },
+    "independent": 17.5,
+    "unit": "hours"
+  },
+  "fingerprint": "cc8693093b2ba7e16b1d635e65385c5be58adb267a96adebb9a50ebed4576e88",
+  "record_hash": "9bd8701405bb56daaecf3cc9f7a6e1a8014b7b563b20c858dc24573a7549094a",
+  "caption_sha256": "9c5fa5195f1cff292db08ce7103f0512bc1726d79062ac34d5c1d84179e58b8d",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "9ff6ab55c30d84f26918b6b803b4be1282586124f0a5b7c86daf497c24d3e4cd"
+  },
+  "visual_checks": {
+    "01.jpg": [
+      {
+        "name": "brand",
+        "passed": true,
+        "missing": [],
+        "recognized": "USELESS DATA LABS"
+      },
+      {
+        "name": "title",
+        "passed": true,
+        "missing": [],
+        "recognized": "The Elevator Time Tax"
+      },
+      {
+        "name": "headline value",
+        "passed": true,
+        "missing": [],
+        "recognized": "17.5 hours"
+      },
+      {
+        "name": "assumptions",
+        "passed": true,
+        "missing": [],
+        "recognized": "MODEL ASSUMPTIONS Elevator waits per active day: 6 - Amount per action: 42 seconds - Active days per year: 250 days"
+      },
+      {
+        "name": "disclosure",
+        "passed": true,
+        "missing": [],
+        "recognized": "Illustrative model * Not observed data"
+      }
+    ]
+  },
+  "limitation": "Checks original reviewed assumptions, arithmetic, exact caption, asset bytes and OCR verification of critical text in generated JPEGs; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval."
+}

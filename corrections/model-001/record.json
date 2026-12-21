@@ -1,0 +1,13 @@
+{
+  "status": "in_flight",
+  "id": "model-001",
+  "title": "The Elevator Time Tax",
+  "reason": "User-authorized replacement of the text-defective rendered JPEG",
+  "original_media_id": "17897582394618214",
+  "original_archive_status": "pending",
+  "approved_image_sha256": "9ff6ab55c30d84f26918b6b803b4be1282586124f0a5b7c86daf497c24d3e4cd",
+  "fingerprint": "cc8693093b2ba7e16b1d635e65385c5be58adb267a96adebb9a50ebed4576e88",
+  "review_sha256": "4147fd049b74f5d58d7d90c1a5422c378210fa93b4926e74fbb20e40a4d4f4d8",
+  "claimed_at": "2026-12-21T12:09:50.985Z",
+  "run_id": "50797382392"
+}
