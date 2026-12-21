@@ -41,11 +41,11 @@ const studies=[
 ];
 </script>
 <script id="instagram-card">
-function renderInstagramCard(canvas,study,input,result){
+function renderInstagramCard(canvas,study,input,result,fontResolver){
   const W=1080,H=1350,c=canvas.getContext('2d');
   canvas.width=W;canvas.height=H;
   const ink='#182321',green='#205e48',muted='#646b61',paper='#f8f6f0',line='#d8d8cd',lime='#e9f5a8',mint='#d9ecdc';
-  const font=(size,weight='normal',family='Arial, sans-serif')=>weight+' '+size+'px '+family;
+  const font=(size,weight='normal',family='Arial, sans-serif')=>fontResolver?fontResolver(size,weight,family):weight+' '+size+'px '+family;
   const txt=(str,x,y,opts={})=>{c.font=font(opts.size||24,opts.weight||'normal',opts.family||'Arial, sans-serif');c.fillStyle=opts.color||ink;c.textAlign=opts.align||'left';c.textBaseline='top';c.fillText(String(str),x,y)};
   const fitted=(str,x,y,maxWidth,size,opts={})=>{let n=size;c.font=font(n,opts.weight||'normal',opts.family||'Arial, sans-serif');while(n>17&&c.measureText(String(str)).width>maxWidth){n-=1;c.font=font(n,opts.weight||'normal',opts.family||'Arial, sans-serif')}txt(str,x,y,{...opts,size:n});};
   const rule=(x1,y,x2)=>{c.strokeStyle=line;c.lineWidth=2;c.beginPath();c.moveTo(x1,y);c.lineTo(x2,y);c.stroke()};
@@ -110,3 +110,4 @@ select(location.hash.slice(1),false);
 </script>
 </body>
 </html>
+

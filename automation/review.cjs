@@ -4,6 +4,7 @@
  */
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {loadImage}=require('@napi-rs/canvas');
+const {inspectImage}=require('./visual-check.cjs');
 const {catalog,calculate,formatNumber}=require('./catalog.cjs');
 const root=path.resolve(__dirname,'..');
 const registryPath=path.join(__dirname,'reviewed-catalog.json');
@@ -97,19 +98,25 @@ async function review(post,rendered,dir,state,reg){
  const expectedCaption=post.type&&evidenceFor(post)?calculate(post).caption:post.caption;
  check(typeof rendered.caption==='string'&&rendered.caption===expectedCaption&&rendered.caption.length<=2000,'caption_integrity','Rendered caption exactly matches the reviewed model or original campaign');
  check(rendered.id===post.id&&rendered.title===post.title,'manifest_identity','Manifest represents the reviewed topic');
- check(Array.isArray(rendered.media)&&rendered.media.length>=1&&rendered.media.length<=10&&new Set(rendered.media).size===rendered.media.length,'media_count','Valid, non-repeated feed image or carousel files');
- const hashes={};
+ const expectedCount=post.files?post.files.length:post.format==='carousel'?3:1;
+ check(Array.isArray(rendered.media)&&rendered.media.length===expectedCount&&rendered.media.every((n,i)=>n===String(i+1).padStart(2,'0')+'.jpg'),'media_count','Exact expected slide count and order');
+ const hashes={},visual={};
  for(const n of rendered.media||[]){
   if(!/^\d\d\.jpg$/.test(n)){check(false,'media_filename','Untrusted media name');continue}
   let ok=false;
   try{const asset=path.join(dir,n),b=fs.readFileSync(asset),img=await loadImage(b);ok=b[0]===255&&b[1]===216&&b.length<8e6&&img.width===1080&&img.height===1350;hashes[n]=sha256(b)}catch{}
   check(ok,'media_integrity',n+' is a decoded 1080 × 1350 JPEG under 8 MB');
+  if(ok&&post.type){
+   const regions=await inspectImage(post,Number(n.slice(0,2))-1,path.join(dir,n));
+   visual[n]=regions;
+   for(const region of regions)check(region.passed,'visible_text',n+' '+region.name+(region.passed?' confirmed in image pixels':': expected text not verified: '+region.missing.join(' / ')));
+  }
  }
  return {
   schema:1,reviewed_at:new Date().toISOString(),id:post.id,title:post.title,decision:errors.length?'BLOCKED':'PASS',errors,checks,
   provenance:evidence||{kind:'unverified',source:'No supported evidence; publication prohibited.'},
-  fingerprint,record_hash:digest(post),caption_sha256:sha256(String(rendered.caption||'')),media_order:[...(rendered.media||[])],media_sha256:hashes,
-  limitation:'Checks original reviewed assumptions, arithmetic, exact caption and asset bytes; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval.'
+  fingerprint,record_hash:digest(post),caption_sha256:sha256(String(rendered.caption||'')),media_order:[...(rendered.media||[])],media_sha256:hashes,visual_checks:visual,
+  limitation:'Checks original reviewed assumptions, arithmetic, exact caption, asset bytes and OCR verification of critical text in generated JPEGs; no empirical-data authentication or semantic fact checking is claimed. New factual claims require a verified evidence pipeline before approval.'
  };
 }
 async function verifyArchive(current,dir,ledger,reg){
@@ -124,3 +131,4 @@ async function verifyArchive(current,dir,ledger,reg){
  return report;
 }
 module.exports={initialRegistry,makeRecord,registry,preflight,review,verifyArchive,fileDigest,sha256,digest};
+

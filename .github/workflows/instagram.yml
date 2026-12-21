@@ -37,6 +37,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install explicit typefaces and OCR quality gate
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fonts-dejavu-core tesseract-ocr tesseract-ocr-eng
       - run: npm install --no-audit --no-fund
       - run: npm test
       - name: Verify exact Instagram account before claiming any post
@@ -96,7 +100,7 @@ jobs:
             echo "Existing review issue #$EXISTING"
             exit 0
           fi
-          printf '%s\n\n[Workflow details](%s)\n\n' 'The editorial gate blocked this item. Nothing was posted for this item. Please review the source provenance, relevance, calculation and media integrity.' "$RUN_URL" > /tmp/udl-review.md
+          printf '%s\n\n[Workflow details](%s)\n\n' 'The editorial gate blocked this item. Nothing was posted for this item. Please review the source provenance, relevance, calculation, media integrity and visible text.' "$RUN_URL" > /tmp/udl-review.md
           node -e "const r=require('./automation/review-failure.json'); for (const e of r.errors) console.log('- '+e.replace(/@/g,'[at]'))" >> /tmp/udl-review.md
           gh issue create --repo "$UDL_REPO" --title "$TITLE" --body-file /tmp/udl-review.md
       - name: Publish with official Instagram API
@@ -124,3 +128,4 @@ jobs:
           EXISTING=$(gh issue list --repo "$UDL_REPO" --state open --search "$TITLE in:title" --json number,title | node -e 'const a=JSON.parse(require("fs").readFileSync(0,"utf8"));const x=a.find(v=>v.title===process.argv[1]);if(x)console.log(x.number)' "$TITLE")
           [ -z "$EXISTING" ] || exit 0
           gh issue create --repo "$UDL_REPO" --title "$TITLE" --body "The publishing stage stopped. Verify the Instagram account and publication ledger before any retry. Workflow: $RUN_URL"
+
