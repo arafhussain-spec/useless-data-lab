@@ -79,6 +79,14 @@
       "run_id": "50808828482",
       "media_id": "18137935621776134",
       "published_at": "2026-12-21T13:16:08.146Z"
+    },
+    "fact-002": {
+      "status": "in_flight",
+      "title": "A QR code can survive damage",
+      "fingerprint": "a1d0af9bb1983b7defce4b6a6a86b8e4e9ab6f62b420c215003dcad11438323d",
+      "review_sha256": "f9d6881cc35f2fe54571479b50f8584c80c27c58409efdcf8aebb558acc3759d",
+      "claimed_at": "2026-12-21T13:31:28.047Z",
+      "run_id": "50811615365"
     }
   }
 }

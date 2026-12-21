@@ -1,8 +1,8 @@
 {
-  "id": "fact-001",
-  "folder": "published_media/fact-001",
-  "title": "The penny that lost money",
-  "caption": "A penny has an extraordinary talent: losing money before anyone spends it.\n\nThe US Mint reported that issuing a one-cent coin cost 3.69 cents in fiscal year 2024. A five-cent nickel cost 13.78 cents. The smallest denomination was costing more than three times its face value.\n\nThe number stamped on a coin is its denomination, not the price of making and distributing it. Next time you see loose change, remember that distinction.\n\nSource: US Mint FY 2024 Annual Report | https://www.usmint.gov/content/dam/usmint/reports/2024-annual-report.pdf#page=12\n\n#UselessDataLabs #DataDiscovery",
+  "id": "fact-002",
+  "folder": "published_media/fact-002",
+  "title": "A QR code can survive damage",
+  "caption": "Ever scanned a QR code with a logo in the middle or a smudge across it? That tiny square has a backup plan.\n\nQR codes include error-correction data alongside the useful information. At their strongest correction level, roughly 30% of codewords can be recovered. A codeword is a unit of encoded data, not an area of the printed design.\n\nThat does not mean every code survives losing 30% of its surface. The location and pattern of damage matter.\n\nA little redundancy is what makes a damaged pattern readable.\n\nSource: DENSO WAVE QR Code specification | https://www.qrcode.com/en/about/\n\n#UselessDataLabs #DataDiscovery",
   "media": [
     "01.jpg"
   ]

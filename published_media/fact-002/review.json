@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-21T13:31:28.047Z",
+  "id": "fact-002",
+  "title": "A QR code can survive damage",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved source-reviewed factual record or preserved historical editorial/model"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "source_origin",
+      "passed": true,
+      "detail": "Recognized primary or official institutional source over HTTPS"
+    },
+    {
+      "check": "source_locator",
+      "passed": true,
+      "detail": "Publisher, precise section and date of editorial source review"
+    },
+    {
+      "check": "evidence_scope",
+      "passed": true,
+      "detail": "Extracted evidence, explicit units/population/period or standard scope"
+    },
+    {
+      "check": "caption_quality",
+      "passed": true,
+      "detail": "Hook, explanation, scope/interpretation and exact source attribution in the reviewed caption"
+    },
+    {
+      "check": "readability",
+      "passed": true,
+      "detail": "Concise numerical result, context and two readable supporting lines"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed evidence record or historical campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Exact expected slide count and order"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg brand confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg title confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline value confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline context confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact one confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact two confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg source attribution confirmed in image pixels"
+    }
+  ],
+  "provenance": {
+    "kind": "source_reviewed_fact",
+    "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+    "source": {
+      "name": "DENSO WAVE QR Code specification",
+      "url": "https://www.qrcode.com/en/about/",
+      "locator": "Dirt and Damage Resistant; codeword restoration",
+      "reviewedOn": "2026-12-21"
+    },
+    "scope": "QR Code at maximum error correction level; recovery depends on the damage pattern",
+    "extracted_evidence": "The developer specifies codeword recovery of up to 30%; a codeword is eight bits. Actual restoration depends on the extent and nature of damage.",
+    "classification": "standard",
+    "inputs": {
+      "scope": "QR Code at maximum error correction level; recovery depends on the damage pattern"
+    },
+    "derivation": null
+  },
+  "fingerprint": "a1d0af9bb1983b7defce4b6a6a86b8e4e9ab6f62b420c215003dcad11438323d",
+  "record_hash": "68673c0877d83275d24f77101d178922683c63bfcccf295016ed5ed9750ba6d4",
+  "caption_sha256": "55763cb0a2a5b804dc477917f3bee7161eb2eaf89ca328f2580aba7eb677ca67",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "3bb5848ececd8b18d1a9397a4508f5d56ab1c4bf37b399088463954fc0428d2a"
+  },
+  "visual_checks": {
+    "01.jpg": [
+      {
+        "name": "brand",
+        "passed": true,
+        "missing": [],
+        "recognized": "USELESS DATA LABS DATA NOBODY ASKED FOR"
+      },
+      {
+        "name": "title",
+        "passed": true,
+        "missing": [],
+        "recognized": "A QR code can survive damage"
+      },
+      {
+        "name": "headline value",
+        "passed": true,
+        "missing": [],
+        "recognized": "30%"
+      },
+      {
+        "name": "headline context",
+        "passed": true,
+        "missing": [],
+        "recognized": "Maximum codeword recovery"
+      },
+      {
+        "name": "supporting fact one",
+        "passed": true,
+        "missing": [],
+        "recognized": "Four error correction levels"
+      },
+      {
+        "name": "supporting fact two",
+        "passed": true,
+        "missing": [],
+        "recognized": "Codewords, not surface area"
+      },
+      {
+        "name": "source attribution",
+        "passed": true,
+        "missing": [],
+        "recognized": "DENSO WAVE QR Code specification"
+      }
+    ]
+  },
+  "limitation": "Checks the exact source-reviewed record, evidence attribution, scope, supported calculation, caption and media bytes, plus critical text in actual JPEGs. Source extraction is editorially verified at review time; this automated integrity gate does not independently browse sources or guarantee semantic truth."
+}

@@ -1,0 +1,8 @@
+{
+  "id": "fact-002",
+  "title": "A QR code can survive damage",
+  "caption": "Ever scanned a QR code with a logo in the middle or a smudge across it? That tiny square has a backup plan.\n\nQR codes include error-correction data alongside the useful information. At their strongest correction level, roughly 30% of codewords can be recovered. A codeword is a unit of encoded data, not an area of the printed design.\n\nThat does not mean every code survives losing 30% of its surface. The location and pattern of damage matter.\n\nA little redundancy is what makes a damaged pattern readable.\n\nSource: DENSO WAVE QR Code specification | https://www.qrcode.com/en/about/\n\n#UselessDataLabs #DataDiscovery",
+  "media": [
+    "01.jpg"
+  ]
+}
