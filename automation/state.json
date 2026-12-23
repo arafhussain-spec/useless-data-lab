@@ -121,12 +121,14 @@
       "published_at": "2026-12-22T12:46:58.011Z"
     },
     "fact-006": {
-      "status": "in_flight",
+      "status": "published",
       "title": "The missing leap years",
       "fingerprint": "4e0217f992fcc8bf66b9de16c91784726a1d081e9768f28f73d35c215f69f854",
       "review_sha256": "7ed057a3487f2c5de91e2ff263519e881eb3b4204fc3e4ad48cdd6df37136cb0",
       "claimed_at": "2026-12-23T20:44:28.012Z",
-      "run_id": "51433859112"
+      "run_id": "51433859112",
+      "media_id": "17996434515108969",
+      "published_at": "2026-12-23T20:44:47.454Z"
     }
   }
 }
