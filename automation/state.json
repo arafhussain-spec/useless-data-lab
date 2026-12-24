@@ -129,6 +129,14 @@
       "run_id": "51433859112",
       "media_id": "17996434515108969",
       "published_at": "2026-12-23T20:44:47.454Z"
+    },
+    "fact-007": {
+      "status": "in_flight",
+      "title": "The invisible mail conveyor",
+      "fingerprint": "f2a88a03a6886c2be4f1790aa1c43416f8612f8a566182c006db0945b9238972",
+      "review_sha256": "99c69bdb63542ba78673cfa402f130628f41bc7df9119ce047744e5cd8128cc5",
+      "claimed_at": "2026-12-24T20:41:21.063Z",
+      "run_id": "51663389230"
     }
   }
 }

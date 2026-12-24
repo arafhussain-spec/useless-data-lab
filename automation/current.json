@@ -1,8 +1,8 @@
 {
-  "id": "fact-006",
-  "folder": "published_media/fact-006",
-  "title": "The missing leap years",
-  "caption": "Every four years we get an extra day. Except when we do not.\n\nIn the Gregorian calendar, centuries are leap years only if divisible by 400. That is why 1900 was not a leap year, 2000 was, and 2100 will not be. There are exactly 97 leap days in a 400-year cycle, not 100.\n\nThree tiny exceptions keep our calendar much closer to the seasons. Your calendar app quietly carries centuries of astronomical housekeeping.\n\nSource: US Naval Observatory, Leap Years | https://aa.usno.navy.mil/faq/leap_years\n\n#UselessDataLabs #DataDiscovery",
+  "id": "fact-007",
+  "folder": "published_media/fact-007",
+  "title": "The invisible mail conveyor",
+  "caption": "A letter looks like a small, slow object. The system moving it is anything but.\n\nThe US Postal Service processed and delivered an average of 361.1 million mailpieces daily in 2025. The agency expresses that throughput as about 4,180 items per second.\n\nThat is an average rate across the whole system, not a claim that every moment has identical traffic.\n\nA single envelope is ordinary. Thousands passing through a national network each second are not.\n\nSource: US Postal Service, Postal Facts | https://facts.usps.com/one-day/\n\n#UselessDataLabs #DataDiscovery",
   "media": [
     "01.jpg"
   ]
