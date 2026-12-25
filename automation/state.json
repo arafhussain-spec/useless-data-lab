@@ -141,12 +141,14 @@
       "published_at": "2026-12-24T20:41:35.287Z"
     },
     "fact-008": {
-      "status": "in_flight",
+      "status": "published",
       "title": "A sunrise every 90 minutes",
       "fingerprint": "f9049e4b6142701cd6df5112f60e481316c523bcf235c7f38097eb76971f0488",
       "review_sha256": "8eb04b713e0383ceda1de408ec2fd2f1cab9e5ef8b5743d918cd4536aee31117",
       "claimed_at": "2026-12-25T20:36:28.356Z",
-      "run_id": "51844450751"
+      "run_id": "51844450751",
+      "media_id": "18134136637862619",
+      "published_at": "2026-12-25T20:36:46.496Z"
     }
   }
 }
