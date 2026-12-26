@@ -151,12 +151,14 @@
       "published_at": "2026-12-25T20:36:46.496Z"
     },
     "fact-009": {
-      "status": "in_flight",
+      "status": "published",
       "title": "What is inside one second?",
       "fingerprint": "7fd1db2ca85b849274df65a67896af7fe8659cb6cef62dd2e5b04bd9e110cdb6",
       "review_sha256": "414e4166935f4d6e139914c6a93df16d1ea7ef27318c12028c5bb3e94927160d",
       "claimed_at": "2026-12-26T19:26:35.390Z",
-      "run_id": "51996858563"
+      "run_id": "51996858563",
+      "media_id": "18071018669716342",
+      "published_at": "2026-12-26T19:26:52.289Z"
     }
   }
 }
