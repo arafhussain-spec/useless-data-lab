@@ -161,12 +161,14 @@
       "published_at": "2026-12-26T19:26:52.289Z"
     },
     "fact-010": {
-      "status": "in_flight",
+      "status": "published",
       "title": "The sky holds more water than rivers",
       "fingerprint": "3ac88606e025e8f06c57f6771c1be95220ad81fa968fca8e33d06b4ee78eea41",
       "review_sha256": "cebaa042bdd1b1ffec88b9290ddf86352ce2dc537747c2343af8297eece2e2e1",
       "claimed_at": "2026-12-27T19:51:14.342Z",
-      "run_id": "52162387021"
+      "run_id": "52162387021",
+      "media_id": "18100454468153256",
+      "published_at": "2026-12-27T19:51:32.296Z"
     }
   }
 }
