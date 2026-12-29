@@ -169,6 +169,14 @@
       "run_id": "52162387021",
       "media_id": "18100454468153256",
       "published_at": "2026-12-27T19:51:32.296Z"
+    },
+    "fact-011": {
+      "status": "in_flight",
+      "title": "Air travel is a counting problem",
+      "fingerprint": "40b2e46d0a6a91b971d92a64deb9ada38004f3f91701194979f2bc61f0e793ce",
+      "review_sha256": "a3cc0f54b74a89a78c3cbe6b901a169ed1b4f305ba241eb82477b39fc37ecf00",
+      "claimed_at": "2026-12-29T00:14:06.751Z",
+      "run_id": "52414960789"
     }
   }
 }
