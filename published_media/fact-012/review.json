@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "reviewed_at": "2026-12-29T21:51:11.064Z",
+  "id": "fact-012",
+  "title": "The barcode digit with a job",
+  "decision": "PASS",
+  "errors": [],
+  "checks": [
+    {
+      "check": "identity",
+      "passed": true,
+      "detail": "Valid topic ID and readable title"
+    },
+    {
+      "check": "reviewed_content",
+      "passed": true,
+      "detail": "Exact reviewed catalog record; unreviewed or modified topics are quarantined"
+    },
+    {
+      "check": "source_classification",
+      "passed": true,
+      "detail": "Approved source-reviewed factual record or preserved historical editorial/model"
+    },
+    {
+      "check": "relevance",
+      "passed": true,
+      "detail": "Reviewed connection to UDL everyday data, mathematics or scientific satire"
+    },
+    {
+      "check": "source_origin",
+      "passed": true,
+      "detail": "Recognized primary or official institutional source over HTTPS"
+    },
+    {
+      "check": "source_locator",
+      "passed": true,
+      "detail": "Publisher, precise section and date of editorial source review"
+    },
+    {
+      "check": "evidence_scope",
+      "passed": true,
+      "detail": "Extracted evidence, explicit units/population/period or standard scope"
+    },
+    {
+      "check": "caption_quality",
+      "passed": true,
+      "detail": "Hook, explanation, scope/interpretation and exact source attribution in the reviewed caption"
+    },
+    {
+      "check": "readability",
+      "passed": true,
+      "detail": "Concise numerical result, context and two readable supporting lines"
+    },
+    {
+      "check": "unique_id",
+      "passed": true,
+      "detail": "Catalog contains exactly one item with this ID"
+    },
+    {
+      "check": "unique_topic",
+      "passed": true,
+      "detail": "No identical normalized title in the catalog"
+    },
+    {
+      "check": "publication_relevance",
+      "passed": true,
+      "detail": "No identical title or content fingerprint already published"
+    },
+    {
+      "check": "caption_integrity",
+      "passed": true,
+      "detail": "Rendered caption exactly matches the reviewed evidence record or historical campaign"
+    },
+    {
+      "check": "manifest_identity",
+      "passed": true,
+      "detail": "Manifest represents the reviewed topic"
+    },
+    {
+      "check": "media_count",
+      "passed": true,
+      "detail": "Exact expected slide count and order"
+    },
+    {
+      "check": "media_integrity",
+      "passed": true,
+      "detail": "01.jpg is a decoded 1080 × 1350 JPEG under 8 MB"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg brand confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg title confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline value confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg headline context confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact one confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg supporting fact two confirmed in image pixels"
+    },
+    {
+      "check": "visible_text",
+      "passed": true,
+      "detail": "01.jpg source attribution confirmed in image pixels"
+    }
+  ],
+  "provenance": {
+    "kind": "source_reviewed_fact",
+    "rationale": "Source-grounded discovery connecting an ordinary experience to an unexpected measurement or standard.",
+    "source": {
+      "name": "GS1, Trade Item Numbering Guidance",
+      "url": "https://support.gs1.org/support/solutions/articles/43000734400-what-to-consider-when-numbering-a-trade-item-",
+      "locator": "GTIN-13 final check digit; GS1 numbering guidance",
+      "reviewedOn": "2026-12-21"
+    },
+    "scope": "GTIN-13 identifiers, commonly encoded in EAN-13 barcodes",
+    "extracted_evidence": "GS1 specifies that the final digit in a GTIN-13 is its check digit. It is calculated from the preceding digits using the GS1 algorithm.",
+    "classification": "standard",
+    "inputs": {
+      "scope": "GTIN-13 identifiers, commonly encoded in EAN-13 barcodes"
+    },
+    "derivation": null
+  },
+  "fingerprint": "f0fbab91339c990f2c735eaa9636e25768cb84627652d5f738b96c0c4ffb1b40",
+  "record_hash": "a37490050f68cd0f8c97762e4636f6d3545b58fb582d83fe4ec7cd1ffb3ab872",
+  "caption_sha256": "d1dded853aa3c495642ad78a89391f69353654e0259a4480e34c9f2976fa903c",
+  "media_order": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "66e49bbcb5bca637b9f1df58d990cbf6bafb3ec4f73b4d84f98edafd30e2b5fa"
+  },
+  "visual_checks": {
+    "01.jpg": [
+      {
+        "name": "brand",
+        "passed": true,
+        "missing": [],
+        "recognized": "USELESS DATA LABS DATA NOBODY ASKED FOR"
+      },
+      {
+        "name": "title",
+        "passed": true,
+        "missing": [],
+        "recognized": "The barcode digit with a job"
+      },
+      {
+        "name": "headline value",
+        "passed": true,
+        "missing": [],
+        "recognized": "1 check digit"
+      },
+      {
+        "name": "headline context",
+        "passed": true,
+        "missing": [],
+        "recognized": "At the end of a GTIN-13"
+      },
+      {
+        "name": "supporting fact one",
+        "passed": true,
+        "missing": [],
+        "recognized": "Twelve preceding digits"
+      },
+      {
+        "name": "supporting fact two",
+        "passed": true,
+        "missing": [],
+        "recognized": "A mathematical integrity check"
+      },
+      {
+        "name": "source attribution",
+        "passed": true,
+        "missing": [],
+        "recognized": "GS1, Trade Item Numbering Guidance"
+      }
+    ]
+  },
+  "limitation": "Checks the exact source-reviewed record, evidence attribution, scope, supported calculation, caption and media bytes, plus critical text in actual JPEGs. Source extraction is editorially verified at review time; this automated integrity gate does not independently browse sources or guarantee semantic truth."
+}

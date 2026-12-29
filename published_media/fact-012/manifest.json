@@ -1,0 +1,8 @@
+{
+  "id": "fact-012",
+  "title": "The barcode digit with a job",
+  "caption": "Look at the thirteen digits under an ordinary EAN-13 barcode. The final one has a different job from the others.\n\nIt is a check digit: a mathematical value calculated from the preceding twelve digits. It helps detect mistakes when a product identifier is entered or read. It does not tell you the product’s price, and it does not prove that a product is genuine.\n\nA barcode is not merely a label. It contains a little arithmetic defence against errors.\n\nTry noticing that final digit the next time you scan groceries.\n\nSource: GS1, Trade Item Numbering Guidance | https://support.gs1.org/support/solutions/articles/43000734400-what-to-consider-when-numbering-a-trade-item-\n\n#UselessDataLabs #DataDiscovery",
+  "media": [
+    "01.jpg"
+  ]
+}

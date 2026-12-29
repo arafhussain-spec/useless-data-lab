@@ -179,6 +179,14 @@
       "run_id": "52414960789",
       "media_id": "17917399236664831",
       "published_at": "2026-12-29T00:14:22.087Z"
+    },
+    "fact-012": {
+      "status": "in_flight",
+      "title": "The barcode digit with a job",
+      "fingerprint": "f0fbab91339c990f2c735eaa9636e25768cb84627652d5f738b96c0c4ffb1b40",
+      "review_sha256": "266b531f7485d5cc0a1d541fc8a093b448b83d9bfb5899783ceacad1c9e852dd",
+      "claimed_at": "2026-12-29T21:51:11.065Z",
+      "run_id": "52621358896"
     }
   }
 }
